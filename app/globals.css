@@ -558,21 +558,42 @@ body {
   position: absolute;
   pointer-events: auto;
   cursor: pointer;
-  left: var(--mobile-left, var(--desktop-left));
+  /* Room an icon needs on each side for its float + mouse drift. The left edge
+     is clamped by it, so an icon placed near the right side (93%) can never
+     slide out of the container and get cut off. */
+  --edge-room: 28px;
+  --w: var(--mobile-width, var(--desktop-width));
+  left: clamp(var(--edge-room), var(--mobile-left, var(--desktop-left)), calc(100% - var(--w) - var(--edge-room)));
   top: var(--mobile-top, var(--desktop-top));
-  width: var(--mobile-width, var(--desktop-width));
+  width: var(--w);
   --distance-x: var(--mobile-distance-x, var(--desktop-distance-x));
   --distance-y: var(--mobile-distance-y, var(--desktop-distance-y));
   animation: mp-float-widget var(--mobile-duration, var(--desktop-duration, 8s)) ease-in-out infinite alternate;
   animation-delay: var(--delay, 0s);
-  will-change: transform;
+  /* Mouse drift (WidgetParallax sets --par-x/--par-y on the container). Uses
+     `translate`, which stacks with the float animation's `transform`. */
+  --depth: 1;
+  translate: calc(var(--par-x, 0px) * var(--depth)) calc(var(--par-y, 0px) * var(--depth));
+  transition: translate 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, translate;
+}
+
+/* A little depth: some icons drift further than others. */
+.integration-widget:nth-of-type(3n + 1) {
+  --depth: 1.5;
+}
+
+.integration-widget:nth-of-type(3n + 2) {
+  --depth: 0.7;
 }
 
 @media (min-width: 768px) {
   .integration-widget {
-    left: var(--desktop-left);
+    --edge-room: 56px;
+    --w: var(--desktop-width);
+    left: clamp(var(--edge-room), var(--desktop-left), calc(100% - var(--w) - var(--edge-room)));
     top: var(--desktop-top);
-    width: var(--desktop-width);
+    width: var(--w);
     --distance-x: var(--desktop-distance-x);
     --distance-y: var(--desktop-distance-y);
     animation: mp-float-widget var(--desktop-duration, 8s) ease-in-out infinite alternate;

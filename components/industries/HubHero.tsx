@@ -8,6 +8,7 @@ import { RichText } from "@/components/RichText";
 import { breadcrumbSchema } from "@/lib/schema";
 import integrationsData from "@/store/integrations.json";
 import type { IntegrationWidgetData } from "@/components/hero-section/IntegrationsHero";
+import { WidgetParallax } from "@/components/hero-section/WidgetParallax";
 
 export interface HubHeroProps {
   h1: string;
@@ -183,6 +184,7 @@ export function HubHero({
 
         {/* Floating Microsoft Ecosystem Widgets Layer - Matching Homepage Hero Distribution */}
         <div className="integration-widgets-container hidden sm:block" aria-hidden="true">
+          <WidgetParallax />
           {widgets.map((widget, idx) => {
             const config = widgetConfigs[widget.id];
             const mergedStyle = config ? { ...widget.style, ...config.style } : widget.style;
