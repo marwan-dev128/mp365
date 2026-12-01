@@ -88,13 +88,13 @@ export function CompareTiersPromo({
         </p>
         <p className="mt-0.5 text-[12px] leading-snug text-mp-ink/70">{c.description}</p>
       </div>
-      <div className="relative flex shrink-0 gap-2">
+      <div className="relative flex shrink-0 flex-col gap-1.5">
         {c.links.map((l) => (
           <Link
             key={l.href}
             href={l.href}
             onClick={onNavigate}
-            className="mega-menu-item inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-mp-petrol px-3.5 py-2 text-[12.5px] font-bold text-white transition-colors hover:bg-mp-petrol-2"
+            className="mega-menu-item inline-flex items-center justify-between gap-2 whitespace-nowrap rounded-full bg-mp-petrol px-3.5 py-2 text-[12.5px] font-bold text-white transition-colors hover:bg-mp-petrol-2"
           >
             {l.label} <span aria-hidden="true">›</span>
           </Link>

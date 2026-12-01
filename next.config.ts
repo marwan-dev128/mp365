@@ -28,6 +28,9 @@ const nextConfig: NextConfig = {
   // slashes, matching the old WordPress site's URL convention — required so
   // the redirect map's `source` patterns (also trailing-slash) match cleanly.
   trailingSlash: true,
+  // Resized images stay cached on the server for 31 days, so a variant is
+  // generated once instead of on every cold request.
+  images: { minimumCacheTTL: 2678400 },
   async redirects() {
     return buildRedirects();
   },
@@ -38,15 +41,8 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: "Cache-Control",
-            value: "no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0",
-          },
-          {
-            key: "Pragma",
-            value: "no-cache",
-          },
-          {
-            key: "Expires",
-            value: "0",
+            // Was no-store, which made every visit re-download every image.
+            value: "public, max-age=86400, stale-while-revalidate=604800",
           },
         ],
       },

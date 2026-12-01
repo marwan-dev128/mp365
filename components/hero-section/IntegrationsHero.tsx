@@ -135,7 +135,7 @@ export function IntegrationsHero({
               height={widget.height}
               sizes="(max-width: 768px) 50px, 110px"
               priority={idx < 3}
-              loading={idx < 3 ? undefined : "lazy"}
+              loading={idx < 3 ? undefined : "eager"}
               className="w-full h-auto object-contain cursor-pointer"
             />
             <span className="integration-tooltip">

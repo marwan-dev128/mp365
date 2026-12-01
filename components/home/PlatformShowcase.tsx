@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -46,6 +46,26 @@ export function PlatformShowcase({
 }: PlatformShowcaseProps = {}) {
   const [activeTab, setActiveTab] = useState<string>(tabs[0]?.id || "travel");
   const tab = tabs.find((t) => t.id === activeTab) ?? tabs[0];
+
+  // The clip is ~1MB and sits below the fold: show the poster and fetch the
+  // video only once the section is close to the viewport.
+  const videoBoxRef = useRef<HTMLDivElement>(null);
+  const [videoReady, setVideoReady] = useState(false);
+  useEffect(() => {
+    const el = videoBoxRef.current;
+    if (!el || videoReady) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setVideoReady(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "300px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [videoReady]);
 
   return (
     <section className="w-full relative bg-white pt-16 sm:pt-20 md:pt-24 pb-4 sm:pb-8" data-component="featureTabsShowcase">
@@ -109,18 +129,18 @@ export function PlatformShowcase({
             </div>
 
             {/* Right Video Mockup Column (Flush to right and bottom with rounded top-left) */}
-            <div className="mt-4 md:mt-0 flex-1 flex items-center md:items-end md:justify-end overflow-hidden h-full">
+            <div ref={videoBoxRef} className="mt-4 md:mt-0 flex-1 flex items-center md:items-end md:justify-end overflow-hidden h-full">
               <video
                 key={tab.video}
-                src={tab.video}
+                src={videoReady ? tab.video : undefined}
                 poster={tab.videoPoster}
-                autoPlay
+                autoPlay={videoReady}
                 muted
                 loop
                 playsInline
                 /* Only the active tab is mounted, so metadata is enough to start;
                    "auto" was buffering the whole clip before first paint. */
-                preload="metadata"
+                preload={videoReady ? "metadata" : "none"}
                 aria-hidden="true"
                 className="object-contain md:object-cover max-h-full w-auto md:w-full rounded-[18px] md:rounded-none md:rounded-tl-[24px] shadow-sm md:shadow-none"
               />
