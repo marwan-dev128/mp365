@@ -3,7 +3,6 @@ import Link from "next/link";
 import React from "react";
 import { MicrosoftLogo } from "@/components/ui/Icons";
 import defaultData from "@/store/integrations.json";
-import { WidgetParallax } from "./WidgetParallax";
 
 // Ecosystem widgets loaded from store/integrations.json
 export interface IntegrationWidgetData {
@@ -116,7 +115,6 @@ export function IntegrationsHero({
 
       {/* ------------------------------------------------ Floating Widgets Layer */}
       <div className="integration-widgets-container">
-        <WidgetParallax />
         {widgets.map((widget, idx) => (
           <div
             key={widget.id}
