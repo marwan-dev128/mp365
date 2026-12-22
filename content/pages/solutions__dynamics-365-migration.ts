@@ -133,8 +133,8 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: Dynamics platforms MP-365 already runs",
       paragraphs: [
-        "OTIS Elevator relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.",
-        "Hunter Panels, a manufacturer, uses MP-365 for Dynamics CRM support that aligns the platform with the business, cuts manual work and improves performance. The US Department of Transportation also relies on MP-365 to manage and support Dynamics 365 CRM.",
+        "An elevator company relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.",
+        "A manufacturer uses MP-365 for Dynamics CRM support that aligns the platform with the business, cuts manual work and improves performance. A federal agency also relies on MP-365 to manage and support Dynamics 365 CRM.",
       ],
     },
     {

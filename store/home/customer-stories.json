@@ -2,30 +2,24 @@
   "title": "The clients we serve,\nthe work we delivered",
   "stories": [
     {
-      "id": "hunter-panels",
-      "name": "Hunter",
-      "logoText": "HUNTER",
-      "logoImage": "/images/mp365/case-studies/hunter-panels-logo.webp",
-      "bgImage": "/images/mp365/case-studies/hunter-panels-dynamics-365.webp",
-      "title": "How Hunter Panels aligned Dynamics CRM with the business and cut manual work",
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "bgImage": "/images/mp365/case-studies/manufacturing-floor-tablet.webp",
+      "title": "How a manufacturer aligned Dynamics CRM with the business and cut manual work",
       "href": "/clients/"
     },
     {
-      "id": "carlisle",
-      "name": "Carlisle",
-      "logoText": "CARLISLE CCM",
-      "logoImage": "/images/mp365/case-studies/carlisle-construction-logo.webp",
-      "bgImage": "/images/mp365/case-studies/carlisle-construction-microsoft-365.webp",
-      "title": "How Carlisle Construction stabilized Dynamics and SharePoint operations within a week",
+      "id": "construction",
+      "name": "Construction",
+      "bgImage": "/images/mp365/case-studies/construction-materials-plant.webp",
+      "title": "How a construction company stabilized Dynamics and SharePoint operations within a week",
       "href": "/clients/"
     },
     {
-      "id": "otis-elevator",
-      "name": "OTIS",
-      "logoText": "OTIS",
-      "logoImage": "/images/mp365/industries/manufacturing-label.webp",
+      "id": "elevator",
+      "name": "Elevator",
       "bgImage": "/images/mp365/industries/manufacturing.webp",
-      "title": "How OTIS Elevator cut Dynamics deployments from 13 hours to 4",
+      "title": "How an elevator company cut Dynamics deployments from 13 hours to 4",
       "href": "/clients/"
     }
   ]

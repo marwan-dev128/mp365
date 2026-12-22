@@ -92,7 +92,7 @@ export const page: PageContent = {
       heading: "Proof: contract tracking and CRM support from similar projects",
       paragraphs: [
         "MP-365 has built contract management with defined stages, owners, reminders and dashboards for legal and finance teams. The client and industry are withheld, and the same pattern applies to hospital and distributor agreements.",
-        "MP-365 also supports Hunter Panels, a manufacturing client, where Dynamics CRM support aligned the platform with the business and cut manual work. That result comes from manufacturing, not from a medical device company. More summaries are on the [clients page](/clients/).",
+        "MP-365 also supports a manufacturing client, where Dynamics CRM support aligned the platform with the business and cut manual work. That result comes from manufacturing, not from a medical device company. More summaries are on the [clients page](/clients/).",
       ],
     },
     {

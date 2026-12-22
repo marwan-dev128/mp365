@@ -116,7 +116,7 @@ export function AboutHero({
                 Microsoft Solutions Partner
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-mp-petrol text-white px-3 py-1">
-                Vernon, CT
+                United States
               </span>
             </div>
           </div>

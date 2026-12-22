@@ -187,7 +187,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof from staged Microsoft migrations",
       paragraphs: [
-        "MP-365 has moved SharePoint from 2007, 2010, 2013 and 2016 to Microsoft 365 in stages for financial and manufacturing clients, and has moved Dynamics 365 from on-premises to the cloud with zero data loss as the goal. The staged method, where each stage is tested before the next begins, is the same one used for applications. See the [Clients](/clients/) page for named results.",
+        "MP-365 has moved SharePoint from 2007, 2010, 2013 and 2016 to Microsoft 365 in stages for financial and manufacturing clients, and has moved Dynamics 365 from on-premises to the cloud with zero data loss as the goal. The staged method, where each stage is tested before the next begins, is the same one used for applications. See the [Clients](/clients/) page for more results.",
       ],
     },
     {

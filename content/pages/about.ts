@@ -9,7 +9,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Who MP-365 is",
       paragraphs: [
-        "MP-365 is a focused team of Microsoft specialists based in Vernon, Connecticut. It specializes in Dynamics 365 Sales and Customer Service, integrations that connect the CRM to ERP systems, Power Platform, SharePoint automation and Copilot.",
+        "MP-365 is a focused team of Microsoft specialists that works with companies across the United States. It specializes in Dynamics 365 Sales and Customer Service, integrations that connect the CRM to ERP systems, Power Platform, SharePoint automation and Copilot.",
         "The company is not a large consulting firm with layers of management and slow-moving processes. The team's goal is simple: your people spend their time on the business, not on the system.",
       ],
     },
@@ -26,7 +26,7 @@ export const page: PageContent = {
       heading: "How the MP-365 team works",
       items: [
         "**Focused specialists.** Each project is handled by people who work on Microsoft products every day.",
-        "**Fast starts.** The team jumps in quickly. Carlisle Construction had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.",
+        "**Fast starts.** The team jumps in quickly. A construction company had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.",
         "**A working first version early.** Project work builds a quick minimum viable product, then validates and refines it with your users before deployment and hand-off.",
         "**Support that fixes and confirms.** Support work follows four steps: understand, jump in, fix and confirm, then brief you.",
         "**Respect for your time.** Your time is the most valuable asset in the project, so the team works around your schedule and keeps you briefed.",
@@ -56,7 +56,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof from client work",
       paragraphs: [
-        "At OTIS Elevator, MP-365 provides platform and operations leadership for Dynamics, and deployments dropped from 13 hours to 4. At Hunter Panels, Dynamics CRM support cut manual work and improved performance. The full list, including government clients, is on the [client results page](/clients/).",
+        "For an elevator company, MP-365 provides platform and operations leadership for Dynamics, and deployments dropped from 13 hours to 4. For a manufacturer, Dynamics CRM support cut manual work and improved performance. More results, including government work, are on the [client results page](/clients/).",
       ],
     },
     {
@@ -78,11 +78,11 @@ export const page: PageContent = {
     },
     {
       q: "How experienced is MP-365 with Dynamics 365?",
-      a: "Dynamics 365 is MP-365's core work, with a focus on Sales and Customer Service and on integrations with ERP systems. Clients include OTIS Elevator, Hunter Panels and the US Department of Transportation. The [client results page](/clients/) shows what the work delivered.",
+      a: "Dynamics 365 is MP-365's core work, with a focus on Sales and Customer Service and on integrations with ERP systems. Clients include an elevator company, a manufacturer and a federal agency. The [client results page](/clients/) shows what the work delivered.",
     },
     {
-      q: "Where is MP-365 based?",
-      a: "MP-365 is based in Vernon, Connecticut, in the United States. The contact details and the Microsoft partner directory listing are on this page, so you can verify the company, check its partner profile and reach the team directly.",
+      q: "Where does MP-365 work?",
+      a: "MP-365 works with clients across the United States, and most of the work runs remotely. The contact details and the Microsoft partner directory listing are on this page, so you can verify the company, check its partner profile and reach the team directly.",
     },
     {
       q: "Is MP-365 the same as companies with a similar name?",
@@ -90,7 +90,7 @@ export const page: PageContent = {
     },
     {
       q: "Does MP-365 work with government agencies?",
-      a: "Yes. Clients include federal and state government organizations, among them the US Department of Transportation and the Connecticut Department of Public Health. MP-365 does not make compliance claims on this site.",
+      a: "Yes. Clients include federal and state government organizations, among them a federal agency whose Dynamics 365 CRM the team supports and a state public health agency. MP-365 does not make compliance claims on this site.",
     },
     {
       q: "What does MP-365 not do?",

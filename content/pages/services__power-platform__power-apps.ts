@@ -164,7 +164,7 @@ export const page: PageContent = {
       heading: "Proof: replacing email-based tracking with one system",
       paragraphs: [
         "One MP-365 client ran support through email. MP-365 moved case tracking into one system that shows the owner, status and urgency of every case. That is the shape of work Power Apps suits: one record per item and a clear owner.",
-        "For named client results, see the [clients page](/clients/).",
+        "For more client results, see the [clients page](/clients/).",
       ],
     },
     {

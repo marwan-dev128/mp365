@@ -109,7 +109,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: Power Platform work in client environments",
       paragraphs: [
-        "MP-365 provides Dynamics support for Hunter Panels, a manufacturer, where the aim is to align the platform with the business, cut manual work and improve performance. At OTIS Elevator, MP-365 leads platform and operations for Dynamics, and deployments dropped from 13 hours to 4 while manual errors fell to near zero.",
+        "MP-365 provides Dynamics support for a manufacturer, where the aim is to align the platform with the business, cut manual work and improve performance. At an elevator company, MP-365 leads platform and operations for Dynamics, and deployments dropped from 13 hours to 4 while manual errors fell to near zero.",
         "Those results come from the same habit that drives Power Platform projects: find the manual step, replace it and measure the change. See more on the [clients page](/clients/).",
       ],
     },

@@ -163,8 +163,8 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: access control experience that carries into portals",
       paragraphs: [
-        "A portal exposes CRM data to outsiders, so how access is governed matters. MP-365 supports Dynamics 365 CRM for the US Department of Transportation, and has built CRM access control for another client with an approval process, documented access levels and automatic access reports.",
-        "That discipline is the same one a Power Pages portal needs: know who can see what, and prove it. See the [clients page](/clients/) for named work.",
+        "A portal exposes CRM data to outsiders, so how access is governed matters. MP-365 supports Dynamics 365 CRM for a federal agency, and has built CRM access control for another client with an approval process, documented access levels and automatic access reports.",
+        "That discipline is the same one a Power Pages portal needs: know who can see what, and prove it. See the [clients page](/clients/) for more client work.",
       ],
     },
     {

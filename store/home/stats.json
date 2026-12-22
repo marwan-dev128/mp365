@@ -1,7 +1,7 @@
 {
   "stats": [
     {
-      "id": "otis",
+      "id": "elevator",
       "iconBg": "#5FE3C8",
       "iconSrc": "/images/mp365/icons/migration-continuity-icon.webp",
       "iconAlt": "Faster deployments",
@@ -9,10 +9,10 @@
         "13 hours",
         "down to 4"
       ],
-      "description": "OTIS Elevator's Dynamics deployments, with manual errors reduced to near zero."
+      "description": "An elevator company's Dynamics deployments, with manual errors reduced to near zero."
     },
     {
-      "id": "carlisle",
+      "id": "construction",
       "iconBg": "#F2A93B",
       "iconSrc": "/images/mp365/icons/data-governance-shield-icon.webp",
       "iconAlt": "Stabilized operations",
@@ -20,7 +20,7 @@
         "Within",
         "a week"
       ],
-      "description": "Carlisle Construction's Dynamics and SharePoint operations stabilized."
+      "description": "A construction company's Dynamics and SharePoint operations stabilized."
     },
     {
       "id": "areas",

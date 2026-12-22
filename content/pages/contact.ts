@@ -48,8 +48,8 @@ export const page: PageContent = {
       a: "Yes. The Ad hoc engagement model has no commitment, no minimum and no retainer, so you pay only when you engage MP-365. Describe the issue in your message, and the team will tell you whether it can help. See the [services overview](/services/) for the range of work.",
     },
     {
-      q: "Where is MP-365 based?",
-      a: "MP-365 is based in Vernon, Connecticut, and works with clients across the United States. Most of the work runs remotely, so your location does not limit the project. The office address and phone number are on this page.",
+      q: "Does MP-365 work with companies in my state?",
+      a: "Yes. MP-365 works with clients across the United States, and most of the work runs remotely, so your location does not limit the project. Use the form, the email address or the phone number on this page to reach the team.",
     },
   ],
   closing:

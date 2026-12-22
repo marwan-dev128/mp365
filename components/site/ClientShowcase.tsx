@@ -6,8 +6,9 @@ type Client = { name: string; logo: string };
 
 /**
  * The Clients page's logo wall, on Home's card language: logos sit in tall
- * parchment tiles, with two named results and a call to action woven into the
- * same grid so it reads as a showcase, not a strip of logos.
+ * parchment tiles, with two results and a call to action woven into the same
+ * grid so it reads as a showcase, not a strip of logos. This is the only place
+ * that names clients, once each; everywhere else the copy says the industry.
  */
 export function ClientShowcase({ clients }: { clients: Client[] }) {
   const tiles: { key: string; wide?: boolean; node: ReactNode }[] = clients.map(
@@ -18,7 +19,7 @@ export function ClientShowcase({ clients }: { clients: Client[] }) {
   );
 
   tiles.splice(0, 0, {
-    key: "otis",
+    key: "elevator",
     wide: true,
     node: (
       <ResultTile
@@ -30,16 +31,20 @@ export function ClientShowcase({ clients }: { clients: Client[] }) {
     ),
   });
   tiles.splice(Math.min(5, tiles.length), 0, {
-    key: "carlisle",
+    key: "construction",
     wide: true,
     node: (
       <ResultTile
         tone="dark"
         value="1 week"
-        label="Carlisle Construction"
+        label="Construction company"
         body="To stabilize Dynamics and SharePoint operations, with no long discovery phase."
       />
     ),
+  });
+  tiles.push({
+    key: "us-dot",
+    node: <NameTile name="US Department of Transportation" />,
   });
   tiles.push({
     key: "cta",
@@ -100,7 +105,7 @@ function LogoTile({ client }: { client: Client }) {
       <div className="relative h-14 w-full max-w-[170px] sm:h-16">
         <Image
           src={client.logo}
-          alt={client.name}
+          alt=""
           fill
           sizes="(min-width: 768px) 170px, 40vw"
           className="object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105"
@@ -108,6 +113,17 @@ function LogoTile({ client }: { client: Client }) {
       </div>
       <p className="text-center text-[11px] font-bold uppercase tracking-[0.12em] text-mp-muted">
         {client.name}
+      </p>
+    </div>
+  );
+}
+
+/** For a client whose logo is not supplied. */
+function NameTile({ name }: { name: string }) {
+  return (
+    <div className="flex h-full min-h-[150px] items-center justify-center rounded-[24px] bg-mp-parchment p-5 transition-transform duration-200 hover:-translate-y-1 sm:min-h-[190px] sm:rounded-[28px] sm:p-6">
+      <p className="text-center font-display text-[15px] font-bold leading-[1.2] tracking-[-0.02em] text-mp-petrol sm:text-[21px]">
+        {name}
       </p>
     </div>
   );

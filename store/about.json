@@ -43,12 +43,12 @@
     },
     {
       "value": "13h to 4h",
-      "unit": "At OTIS Elevator",
+      "unit": "Elevator company",
       "label": "Dynamics deployment time"
     },
     {
       "value": "1 Week",
-      "unit": "At Carlisle",
+      "unit": "Construction company",
       "label": "To stabilize Dynamics and SharePoint operations"
     }
   ],
@@ -71,16 +71,16 @@
       {
         "tag": "PROVEN",
         "title": "Trusted across industries",
-        "description": "Clients include OTIS Elevator, Carlisle Construction, Hunter Panels, the US Department of Transportation and the Connecticut Department of Public Health.",
+        "description": "Clients include elevator, construction and manufacturing companies, plus federal and state government agencies.",
         "highlight": "See client results"
       }
     ]
   },
   "locationCard": {
-    "eyebrow": "HEADQUARTERS & SERVICE AREA",
-    "title": "Based in Connecticut, working across the United States",
-    "description": "MP-365 (Modern Partners 365) is based in Vernon, Connecticut, and works with mid-size and enterprise companies across the United States.",
-    "address": "59 Winding Brook Trail, Vernon, CT 06066",
+    "eyebrow": "SERVICE AREA",
+    "title": "Working with teams across the United States",
+    "description": "MP-365 (Modern Partners 365) works with mid-size and enterprise companies across the country. Most of the work runs remotely, so your location does not limit the project.",
+    "serviceArea": "United States",
     "phone": "(+1) 860-208-9537",
     "phoneHref": "tel:+18602089537",
     "email": "info@mp-365.com",

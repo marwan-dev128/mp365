@@ -45,15 +45,16 @@ export function ClientLogos({
           />
 
           <div className="mp-animate-marquee flex items-center gap-10 sm:gap-14 md:gap-16 py-1.5">
+            {/* Each client is named once: the looped copies are decorative */}
             {marqueeList.map((client, idx) => (
               <div
-                key={`${client.name}-${idx}`}
+                key={`${client.logo}-${idx}`}
+                aria-hidden={idx >= clients.length || undefined}
                 className="flex h-[42px] sm:h-[48px] md:h-[52px] shrink-0 items-center justify-center cursor-pointer"
-                title={client.name}
               >
                 <Image
                   src={client.logo}
-                  alt={client.name}
+                  alt={idx < clients.length ? client.name : ""}
                   width={180}
                   height={48}
                   className="h-auto max-h-[34px] sm:max-h-[40px] md:max-h-[44px] w-auto max-w-[130px] sm:max-w-[160px] md:max-w-[180px] object-contain opacity-75 grayscale transition-all duration-300 hover:scale-110 hover:opacity-100 hover:grayscale-0"

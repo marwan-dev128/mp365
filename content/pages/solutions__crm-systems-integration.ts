@@ -135,7 +135,7 @@ export const page: PageContent = {
       heading: "Proof: integrations with logging and alerts",
       paragraphs: [
         "In client work, MP-365 has built integrations between the CRM and marketing systems that use logging and alerts, service accounts instead of personal accounts, and secure password storage. The result is connections that report their own failures instead of dropping records quietly.",
-        "Hunter Panels, a manufacturer, uses MP-365 for Dynamics CRM support that cuts manual work and aligns the platform with the business.",
+        "A manufacturer uses MP-365 for Dynamics CRM support that cuts manual work and aligns the platform with the business.",
       ],
     },
     {

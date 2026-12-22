@@ -13,22 +13,24 @@ export const site = {
   phone: "+1-860-208-9537",
   phoneDisplay: "(+1) 860-208-9537",
   email: "info@mp-365.com",
+  // The client asked for no address and no home state anywhere on the site. The
+  // columns are required, so they stay blank here and nothing renders them.
   address: {
-    street: "59 Winding Brook Trail",
-    city: "Vernon",
-    region: "CT",
-    postalCode: "06066",
+    street: "",
+    city: "",
+    region: "",
+    postalCode: "",
     country: "US",
   },
   geo: {
-    latitude: 41.8434,
-    longitude: -72.4776,
+    latitude: 0,
+    longitude: 0,
   },
   sameAs: [
     "https://www.linkedin.com/company/mp-365/",
     "https://appsource.microsoft.com/en-US/marketplace/partner-dir/263f1063-d5d7-4d25-ac90-7b75e302003c/overview",
   ],
-  areaServed: ["Connecticut", "New England", "United States"],
+  areaServed: ["United States"],
   people: [
     {
       slug: "mp365-team",

@@ -150,7 +150,7 @@ export const page: PageContent = {
       heading: "Proof: integrations that run on service accounts",
       paragraphs: [
         "MP-365 built reliable integrations between Dynamics 365, ERP and marketing systems with logging and alerts, service accounts instead of personal accounts and secure password storage. Agents that call business systems need the same discipline, because a connection tied to one person's login breaks when that person leaves.",
-        "Named projects are on the [clients page](/clients/).",
+        "More client work is on the [clients page](/clients/).",
       ],
     },
     {

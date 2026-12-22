@@ -6,7 +6,6 @@ export interface ConsultationHubProps {
   phoneHref?: string;
   email?: string;
   emailHref?: string;
-  address?: string;
   guarantees?: {
     title: string;
     description: string;
@@ -18,7 +17,6 @@ export function ConsultationHub({
   phoneHref = defaultData.phoneHref,
   email = defaultData.email,
   emailHref = defaultData.emailHref,
-  address = "59 Winding Brook Trail, Vernon, CT 06066",
   guarantees = defaultData.guarantees,
 }: ConsultationHubProps = {}) {
   return (
@@ -68,10 +66,10 @@ export function ConsultationHub({
 
                 <div>
                   <span className="text-xs font-bold uppercase tracking-wider text-mp-muted block mb-1">
-                    Headquarters
+                    Service Area
                   </span>
                   <p className="font-semibold text-mp-ink leading-relaxed">
-                    {address}
+                    United States
                   </p>
                 </div>
               </div>

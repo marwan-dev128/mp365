@@ -133,7 +133,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: fast starts and large file moves",
       paragraphs: [
-        "Carlisle Construction asked MP-365 to steady its Dynamics and SharePoint operations. MP-365 stabilized them within a week, with no long discovery phase. That same fast, hands-on start suits a deal, where the calendar matters more than a thick planning document.",
+        "A construction company asked MP-365 to steady its Dynamics and SharePoint operations. MP-365 stabilized them within a week, with no long discovery phase. That same fast, hands-on start suits a deal, where the calendar matters more than a thick planning document.",
         "In another client project, MP-365 moved file shares holding hundreds of thousands of files into organized SharePoint libraries with metadata, version control and workflows.",
       ],
     },

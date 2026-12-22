@@ -160,7 +160,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: automation that cut deployment time",
       paragraphs: [
-        "MP-365 leads platform and operations for Dynamics at OTIS Elevator. Deployments went from 13 hours to 4, and manual errors fell to near zero. The principle is the one behind every flow MP-365 builds: replace a repeated manual step with a repeatable one.",
+        "MP-365 leads platform and operations for Dynamics at an elevator company. Deployments went from 13 hours to 4, and manual errors fell to near zero. The principle is the one behind every flow MP-365 builds: replace a repeated manual step with a repeatable one.",
         "Read more on the [clients page](/clients/).",
       ],
     },

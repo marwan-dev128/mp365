@@ -39,7 +39,6 @@ export default async function AboutPage() {
       <ApproachGrid />
       <EvolutionTimeline />
       <OfficeLocationCard
-        address={`${settings.street}, ${settings.city}, ${settings.region} ${settings.postalCode}`}
         phone={settings.phoneDisplay}
         phoneHref={`tel:${settings.phone}`}
         email={settings.email}

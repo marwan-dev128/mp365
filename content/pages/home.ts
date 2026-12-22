@@ -24,7 +24,7 @@ export const page: PageContent = {
       heading: "Why teams choose MP-365 for Dynamics 365 and Microsoft 365",
       items: [
         "**A small, senior team.** You work with specialists who do the work, not layers of management and slow processes.",
-        "**Fast starts.** MP-365 jumps into the problem first. Carlisle Construction had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.",
+        "**Fast starts.** MP-365 jumps into the problem first. A construction company had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.",
         "**Hands-on delivery.** The team builds a working first version early, then refines it with your users instead of writing long planning documents.",
         "**A Microsoft focus.** MP-365 (Modern Partners 365) works on Dynamics 365, Microsoft 365, Power Platform and Copilot. [About MP-365](/about/) explains the company and its partner status.",
         "**Your time comes first.** The aim is that your people spend their time on the business, not on the system.",
@@ -34,10 +34,10 @@ export const page: PageContent = {
       type: "list",
       heading: "Proof: Dynamics 365 client results",
       items: [
-        "**OTIS Elevator:** MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero.",
-        "**Carlisle Construction:** Dynamics and SharePoint operations were stabilized within a week.",
-        "**Hunter Panels:** Dynamics CRM support aligned the platform with how the business works, cut manual work and improved performance.",
-        "**More detail:** the [client results and case studies](/clients/) page lists every client, including federal and state government work.",
+        "**Elevator company:** MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero.",
+        "**Construction company:** Dynamics and SharePoint operations were stabilized within a week.",
+        "**Manufacturer:** Dynamics CRM support aligned the platform with how the business works, cut manual work and improved performance.",
+        "**More detail:** the [client results and case studies](/clients/) page covers more work, including federal and state government.",
       ],
     },
     {
@@ -105,7 +105,7 @@ export const page: PageContent = {
     },
     {
       q: "Can MP-365 take over an existing Dynamics 365 system?",
-      a: "Yes. MP-365 often supports and improves systems that already exist. For OTIS Elevator it provides platform and operations leadership for Dynamics, and for Hunter Panels it supports a CRM so the platform matches the business. Support work starts by understanding the setup, then fixing and confirming.",
+      a: "Yes. MP-365 often supports and improves systems that already exist. For an elevator company it provides platform and operations leadership for Dynamics, and for a manufacturer it supports a CRM so the platform matches the business. Support work starts by understanding the setup, then fixing and confirming.",
     },
   ],
   closing:

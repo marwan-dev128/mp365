@@ -3,41 +3,36 @@ import type { PageContent } from "../types";
 export const page: PageContent = {
   path: "/clients/",
   intro:
-    "These Dynamics 365 case studies show who MP-365 works with and what changed for them. Clients include construction, manufacturing and elevator companies, plus federal and state government agencies. Below you find named client results first, then the kinds of problems MP-365 solves.",
+    "These Dynamics 365 case studies show who MP-365 works with and what changed for them. Clients include construction, manufacturing and elevator companies, plus federal and state government agencies. Below you find results by industry first, then the kinds of problems MP-365 solves.",
   blocks: [
     {
       type: "table",
-      heading: "Dynamics 365 case studies: results by client",
-      headers: ["Client", "Industry", "What MP-365 did", "Result"],
+      heading: "Dynamics 365 case studies: results by industry",
+      headers: ["Industry", "What MP-365 did", "Result"],
       rows: [
         [
-          "Carlisle Construction",
           "[Construction](/industries/construction-engineering/)",
           "Stepped into Dynamics and SharePoint operations with no long discovery phase.",
           "Operations were stabilized within a week.",
         ],
         [
-          "Hunter Panels",
           "[Manufacturing](/industries/manufacturing/)",
           "Supports Dynamics CRM so the platform fits how the business works.",
           "Less manual work and better performance.",
         ],
         [
-          "OTIS Elevator",
           "Elevator and facilities",
           "Provides platform and operations leadership for Dynamics.",
           "Deployments dropped from 13 hours to 4, and manual errors fell to near zero.",
         ],
         [
-          "US Department of Transportation",
           "[Federal government](/industries/government/)",
           "Manages and supports Dynamics 365 CRM.",
           "Ongoing support of the agency's CRM platform.",
         ],
         [
-          "Connecticut Department of Public Health",
           "[State government](/industries/government/)",
-          "Client work for a state agency.",
+          "Client work for a public health agency.",
           "State government work.",
         ],
       ],
@@ -160,15 +155,15 @@ export const page: PageContent = {
   faqs: [
     {
       q: "Who does MP-365 work with?",
-      a: "MP-365 works with mid-size and enterprise organizations. Named clients include Carlisle Construction, Hunter Panels, OTIS Elevator, the US Department of Transportation and the Connecticut Department of Public Health. The industries covered are construction, manufacturing, healthcare, elevator and facilities, and government.",
+      a: "MP-365 works with mid-size and enterprise organizations. The industries covered are construction, manufacturing, healthcare, elevator and facilities, and federal and state government. The organizations shown on this page are ones the team has worked with.",
     },
     {
       q: "What results has MP-365 delivered?",
-      a: "At OTIS Elevator, Dynamics deployments dropped from 13 hours to 4, and manual errors fell to near zero. Carlisle Construction had its Dynamics and SharePoint operations stabilized within a week. Hunter Panels cut manual work and improved performance.",
+      a: "For an elevator company, Dynamics deployments dropped from 13 hours to 4, and manual errors fell to near zero. A construction company had its Dynamics and SharePoint operations stabilized within a week. A manufacturer cut manual work and improved performance.",
     },
     {
       q: "Does MP-365 work with government agencies?",
-      a: "Yes. Clients include federal and state government organizations. MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation, and it has worked with the Connecticut Department of Public Health. MP-365 makes no compliance promises on this page.",
+      a: "Yes. Clients include federal and state government organizations. MP-365 manages and supports Dynamics 365 CRM for a federal agency, and it has worked with a state public health agency. MP-365 makes no compliance promises on this page.",
     },
     {
       q: "Are these client results typical?",
@@ -176,7 +171,7 @@ export const page: PageContent = {
     },
     {
       q: "Can MP-365 fix a Dynamics 365 system that is already live?",
-      a: "Yes. Several results here come from stepping into an existing system. MP-365 starts by understanding the setup, then fixes what matters most and confirms the result. Carlisle Construction saw its operations stabilized within a week.",
+      a: "Yes. Several results here come from stepping into an existing system. MP-365 starts by understanding the setup, then fixes what matters most and confirms the result. One construction company saw its operations stabilized within a week.",
     },
     {
       q: "Does MP-365 only work with Dynamics 365?",
@@ -184,7 +179,7 @@ export const page: PageContent = {
     },
     {
       q: "Are the problem-and-result stories real?",
-      a: "Yes. They describe real kinds of work MP-365 has delivered, with client details removed. The named clients appear in the results table. The anonymous stories show the pattern of problem, solution and result without identifying the organization.",
+      a: "Yes. They describe real kinds of work MP-365 has delivered, with client details removed. The results table gives the industry behind each result. The stories show the pattern of problem, solution and result without identifying the organization.",
     },
     {
       q: "How do I know MP-365 can handle a project my size?",

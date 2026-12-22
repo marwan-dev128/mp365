@@ -137,7 +137,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: faster, steadier Dynamics deployments",
       paragraphs: [
-        "OTIS Elevator relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.",
+        "An elevator company relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.",
         "In another CRM deployment, MP-365 set up automatic deployment, a reliable quality-assurance cycle, release notes and a backlog the team can track. The result was releases that no longer depended on one person's memory.",
       ],
     },

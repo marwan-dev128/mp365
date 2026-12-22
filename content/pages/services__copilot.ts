@@ -97,9 +97,9 @@ export const page: PageContent = {
     },
     {
       type: "prose",
-      heading: "Proof: a stable Dynamics 365 platform for OTIS Elevator",
+      heading: "Proof: a stable Dynamics 365 platform for an elevator company",
       paragraphs: [
-        "Agents and Copilot rely on a platform that behaves predictably. MP-365 provides platform and operations leadership for Dynamics 365 at OTIS Elevator, where deployments dropped from 13 hours to 4 and manual errors fell to near zero.",
+        "Agents and Copilot rely on a platform that behaves predictably. MP-365 provides platform and operations leadership for Dynamics 365 at an elevator company, where deployments dropped from 13 hours to 4 and manual errors fell to near zero.",
         "See all [MP-365 client results](/clients/).",
       ],
     },

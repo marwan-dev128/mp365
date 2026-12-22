@@ -97,7 +97,7 @@ export const page: PageContent = {
       heading: "Proof from a data governance engagement",
       paragraphs: [
         "In one MP-365 engagement, Dynamics 365 access was granted by email and nobody could say who held which role. MP-365 introduced an approval process, documented the access levels and set up automatic access reports. Access now follows a written process instead of memory.",
-        "The company stays anonymous in this example. See the [Clients](/clients/) page for named results across other projects.",
+        "The company stays anonymous in this example. See the [Clients](/clients/) page for results across other projects.",
       ],
     },
     {

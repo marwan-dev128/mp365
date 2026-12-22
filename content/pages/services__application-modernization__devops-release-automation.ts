@@ -194,9 +194,9 @@ export const page: PageContent = {
     },
     {
       type: "prose",
-      heading: "Proof from OTIS Elevator and CRM deployments",
+      heading: "Proof: release automation for an elevator company and a CRM",
       paragraphs: [
-        "At OTIS Elevator, MP-365 gave platform and operations leadership for Dynamics, and deployments fell from 13 hours to 4, with manual errors reduced to near zero. In another engagement, MP-365 set up automatic deployment, a reliable QA cycle, release notes and a trackable backlog for a CRM. Both follow the pattern on this page. The [Clients](/clients/) page has more results.",
+        "At an elevator company, MP-365 gave platform and operations leadership for Dynamics, and deployments fell from 13 hours to 4, with manual errors reduced to near zero. In another engagement, MP-365 set up automatic deployment, a reliable QA cycle, release notes and a trackable backlog for a CRM. Both follow the pattern on this page. The [Clients](/clients/) page has more results.",
       ],
     },
     {

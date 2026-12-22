@@ -55,7 +55,7 @@ const MILESTONES: MilestoneItem[] = [
     description:
       "MP-365 releases the solution, trains your people and documents the build, then stays available for continuous improvement.",
     highlights: ["Change management and training", "Documentation", "Warranty and support"],
-    image: "/images/mp365/case-studies/hunter-panels-dynamics-365.webp",
+    image: "/images/mp365/case-studies/manufacturing-floor-tablet.webp",
     linkText: "Book a free consultation",
     href: "/contact/",
   },

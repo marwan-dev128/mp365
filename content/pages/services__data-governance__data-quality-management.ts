@@ -162,7 +162,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: one process and clean numbers",
       paragraphs: [
-        "In one MP-365 sales tracking project, scattered spreadsheets and inconsistent records gave way to one sales process in Dynamics 365 with live dashboards for leadership. Dashboards only work when the underlying records are consistent. In another project, MP-365 built reliable integrations between the CRM and ERP and marketing systems with logging and alerts, so errors surfaced instead of quietly creating bad records. See the [Clients](/clients/) page for named results.",
+        "In one MP-365 sales tracking project, scattered spreadsheets and inconsistent records gave way to one sales process in Dynamics 365 with live dashboards for leadership. Dashboards only work when the underlying records are consistent. In another project, MP-365 built reliable integrations between the CRM and ERP and marketing systems with logging and alerts, so errors surfaced instead of quietly creating bad records. See the [Clients](/clients/) page for more results.",
       ],
     },
     {

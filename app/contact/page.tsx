@@ -10,7 +10,7 @@ import { getPageContent } from "@/content/pages";
 import { getSiteSettings } from "@/lib/data";
 import { planMetadata } from "@/lib/metadata";
 import { stripInlineMarkup } from "@/lib/richtext";
-import { ORG_ID, breadcrumbSchema } from "@/lib/schema";
+import { AREA_SERVED, ORG_ID, breadcrumbSchema } from "@/lib/schema";
 import { getSitePage } from "@/lib/site-data";
 import clientsData from "@/store/clients.json";
 
@@ -22,7 +22,6 @@ export default async function ContactPage() {
   const settings = await getSiteSettings();
   const plan = getSitePage(PATH);
   const content = getPageContent(PATH);
-  const address = `${settings.street}, ${settings.city}, ${settings.region} ${settings.postalCode}`;
 
   return (
     <>
@@ -38,7 +37,7 @@ export default async function ContactPage() {
               contactType: "sales",
               telephone: settings.phone,
               email: settings.email,
-              areaServed: settings.areaServed,
+              areaServed: AREA_SERVED,
               availableLanguage: "English",
             },
           ],
@@ -59,7 +58,6 @@ export default async function ContactPage() {
         phoneHref={`tel:${settings.phone}`}
         email={settings.email}
         emailHref={`mailto:${settings.email}`}
-        address={address}
       />
 
       <Container className="py-14 sm:py-20">

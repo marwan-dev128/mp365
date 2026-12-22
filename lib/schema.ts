@@ -29,6 +29,10 @@ import type { SiteSettings, Person as PersonRow } from "@prisma/client";
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
+// The client asked for no address and no home state anywhere on the site. Set
+// here, not from settings, so an old database row cannot bring them back.
+export const AREA_SERVED = "United States";
+
 /** Canonical @id for a person, stable across every page that cites them. */
 export function personId(slug: string) {
   return `${SITE_URL}/about/#person-${slug}`;
@@ -44,21 +48,12 @@ export function organizationSchema(settings: SiteSettings, people: PersonRow[]) 
     url: `${SITE_URL}/`,
     // The official brand lockup — the same asset the visible header renders,
     // so the logo Google associates with the entity matches what users see.
-    logo: `${SITE_URL}/logo-brand.png`,
-    // A square variant for surfaces that want one; the wide lockup crops badly.
-    image: `${SITE_URL}/android-chrome-512x512.png`,
+    logo: `${SITE_URL}/mp365-logo.png`,
+    image: `${SITE_URL}/mp365-logo.png`,
     description: plain(settings.description),
     telephone: settings.phone,
     email: settings.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: settings.street,
-      addressLocality: settings.city,
-      addressRegion: settings.region,
-      postalCode: settings.postalCode,
-      addressCountry: settings.country,
-    },
-    areaServed: settings.areaServed,
+    areaServed: AREA_SERVED,
     // Only emitted when non-empty — an empty sameAs array is noise, and the
     // Partner Center / Clutch / G2 URLs are still outstanding from the client.
     ...(settings.sameAs.length ? { sameAs: settings.sameAs } : {}),

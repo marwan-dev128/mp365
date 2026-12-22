@@ -266,7 +266,7 @@ export async function BlogPostLayout({ post }: { post: BlogPost }) {
             <div className="col-span-full md:col-span-5">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[20px] border border-white/15 bg-mp-dark-subtle shadow-sm">
                 <Image
-                  src="/images/mp365/case-studies/hunter-panels-dynamics-365.webp"
+                  src="/images/mp365/case-studies/manufacturing-floor-tablet.webp"
                   alt="Enterprise Modernization Platform"
                   fill
                   sizes="(max-width: 768px) 100vw, 400px"

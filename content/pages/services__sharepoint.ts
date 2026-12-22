@@ -137,7 +137,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof from SharePoint projects",
       paragraphs: [
-        "At Carlisle Construction, MP-365 stabilized Dynamics 365 and SharePoint operations without a long discovery phase. The team started on the live problems first. See [client results](/clients/) for more.",
+        "At a construction company, MP-365 stabilized Dynamics 365 and SharePoint operations without a long discovery phase. The team started on the live problems first. See [client results](/clients/) for more.",
         "MP-365 has also upgraded SharePoint 2007, 2010, 2013 and 2016 environments to Microsoft 365 in stages for financial and manufacturing companies. Another project moved file shares holding hundreds of thousands of files into organized SharePoint libraries with metadata, version control and workflows.",
       ],
     },

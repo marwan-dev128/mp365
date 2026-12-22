@@ -135,7 +135,7 @@ export const page: PageContent = {
     },
     {
       q: "Is the work different for a federal agency than for a private company?",
-      a: "The tools are the same, but the access rules and approval steps are usually stricter for a federal agency. MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation. The setup centers on documented roles and clear records of who can see what.",
+      a: "The tools are the same, but the access rules and approval steps are usually stricter for a federal agency. MP-365 already manages and supports Dynamics 365 CRM for one such agency. The setup centers on documented roles and clear records of who can see what.",
     },
     {
       q: "Where should an industry team start?",

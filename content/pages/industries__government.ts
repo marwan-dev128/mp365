@@ -80,7 +80,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: federal and state government clients",
       paragraphs: [
-        "MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation, a federal client. It also works with the Connecticut Department of Public Health, a state government client.",
+        "MP-365 manages and supports Dynamics 365 CRM for a federal agency. It also works with a state public health agency.",
         "In similar projects, MP-365 has replaced email-based support with case tracking that shows owner, status and urgency, and has set up CRM access control with an approval process and documented access levels.",
       ],
     },
@@ -119,7 +119,7 @@ export const page: PageContent = {
     },
     {
       q: "How do government teams use Dynamics 365?",
-      a: "Government teams use Dynamics 365 to log requests as cases, assign owners and track status through closure. Staff see the history of a constituent or partner before responding. MP-365 supports Dynamics 365 CRM for a federal client, the US Department of Transportation.",
+      a: "Government teams use Dynamics 365 to log requests as cases, assign owners and track status through closure. Staff see the history of a constituent or partner before responding. MP-365 supports Dynamics 365 CRM for a federal agency.",
     },
     {
       q: "What is a government contracting CRM?",
@@ -139,7 +139,7 @@ export const page: PageContent = {
     },
     {
       q: "Has MP-365 worked with government agencies?",
-      a: "Yes, MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation and works with the Connecticut Department of Public Health. These are the only government results MP-365 names. Other details of those engagements are not published here.",
+      a: "Yes, MP-365 manages and supports Dynamics 365 CRM for a federal agency and works with a state public health agency. Other details of those engagements are not published here. Ask on a discovery call, and MP-365 will explain what it can share.",
     },
     {
       q: "How do we start with MP-365 on a government CRM?",

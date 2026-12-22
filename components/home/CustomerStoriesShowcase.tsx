@@ -9,8 +9,6 @@ import defaultData from "@/store/home/customer-stories.json";
 export interface Story {
   id: string;
   name: string;
-  logoText: string;
-  logoImage: string;
   bgImage: string;
   title: string;
   href: string;
@@ -25,7 +23,7 @@ export function CustomerStoriesShowcase({
   title = defaultData.title,
   stories = defaultData.stories,
 }: CustomerStoriesShowcaseProps = {}) {
-  const defaultActiveId = stories?.[0]?.id ?? defaultData.stories[0]?.id ?? "hunter-panels";
+  const defaultActiveId = stories?.[0]?.id ?? defaultData.stories[0]?.id ?? "manufacturing";
   const [activeId, setActiveId] = useState<string>(defaultActiveId);
   const currentActiveId = activeId || defaultActiveId;
 

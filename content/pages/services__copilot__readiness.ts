@@ -175,7 +175,7 @@ export const page: PageContent = {
       heading: "Proof: moving messy files into governed libraries",
       paragraphs: [
         "MP-365 moved a client's file shares with hundreds of thousands of files into organized SharePoint libraries with metadata, version control and workflows. That work is the same cleanup readiness points to: clear structure, known owners and files that are easy to classify.",
-        "You can see named clients on the [MP-365 clients page](/clients/).",
+        "You can see who MP-365 works with on the [MP-365 clients page](/clients/).",
       ],
     },
     {

@@ -278,11 +278,11 @@
       ],
       "featureCard": {
         "tag": "Client result",
-        "title": "OTIS Elevator: deployments from 13 hours to 4",
+        "title": "Elevator company: deployments from 13 hours to 4",
         "description": "Platform and operations leadership for Dynamics, with manual errors reduced to near zero.",
         "href": "/clients/",
         "ctaText": "See client results",
-        "bgImage": "/images/mp365/case-studies/otis-elevator-application-modernization.webp"
+        "bgImage": "/images/mp365/case-studies/machine-shop-technician.webp"
       }
     },
     {
@@ -370,11 +370,11 @@
       ],
       "featureCard": {
         "tag": "Client result",
-        "title": "Carlisle Construction: stable within a week",
+        "title": "Construction company: stable within a week",
         "description": "Dynamics and SharePoint operations stabilized with no long discovery phase.",
         "href": "/clients/",
         "ctaText": "See client results",
-        "bgImage": "/images/mp365/case-studies/carlisle-construction-microsoft-365.webp"
+        "bgImage": "/images/mp365/case-studies/construction-materials-plant.webp"
       }
     },
     {
@@ -460,11 +460,11 @@
       ],
       "featureCard": {
         "tag": "Client result",
-        "title": "Hunter Panels: less manual work",
+        "title": "Manufacturer: less manual work",
         "description": "Dynamics CRM support that aligns the platform with the business and improves performance.",
         "href": "/clients/",
         "ctaText": "See client results",
-        "bgImage": "/images/mp365/case-studies/hunter-panels-dynamics-365.webp"
+        "bgImage": "/images/mp365/case-studies/manufacturing-floor-tablet.webp"
       }
     }
   ],

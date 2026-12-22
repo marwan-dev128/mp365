@@ -99,7 +99,7 @@ export const page: PageContent = {
       type: "prose",
       heading: "Proof: public health agency and case tracking experience",
       paragraphs: [
-        "MP-365 has worked with the Connecticut Department of Public Health, a state government client. This page does not claim a specific result for that engagement.",
+        "MP-365 has worked with a state public health agency. This page does not claim a specific result for that engagement.",
         "MP-365 has also replaced email-based support with one case system showing owner, status and urgency. That client and industry are withheld, and the result is not a healthcare result. See the [clients page](/clients/) for more.",
       ],
     },
@@ -158,7 +158,7 @@ export const page: PageContent = {
     },
     {
       q: "Has MP-365 worked with public health agencies?",
-      a: "Yes. MP-365 has worked with the Connecticut Department of Public Health, a state government client. This page does not publish results from that engagement. You can ask about relevant experience on a discovery call, and MP-365 will explain what it can share.",
+      a: "Yes. MP-365 has worked with a state public health agency. This page does not publish results from that engagement. You can ask about relevant experience on a discovery call, and MP-365 will explain what it can share.",
     },
     {
       q: "How do you track service requests in a healthcare organization?",

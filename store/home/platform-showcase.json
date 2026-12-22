@@ -16,7 +16,7 @@
         "metrics": [
           {
             "value": "13h to 4h",
-            "label": "deployment time at OTIS Elevator"
+            "label": "deployment time at an elevator company"
           },
           {
             "value": "Near zero",
@@ -24,7 +24,7 @@
           }
         ],
         "quote": "Faster, smoother Dynamics deployments, with manual errors reduced to near zero.",
-        "author": "OTIS Elevator, platform and operations leadership for Dynamics",
+        "author": "Elevator company, platform and operations leadership for Dynamics",
         "caseStudyHref": "/clients/"
       }
     },

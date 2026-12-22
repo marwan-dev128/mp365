@@ -41,7 +41,7 @@ model SiteSettings {
   country     String
   latitude    Float
   longitude   Float
-  areaServed  String[] // e.g. ["Connecticut", "New England", "United States"]
+  areaServed  String[] // e.g. ["United States"]
   sameAs      String[] // LinkedIn, Partner Center, Clutch, G2, etc.
   updatedAt   DateTime @updatedAt
 }

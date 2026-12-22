@@ -87,9 +87,9 @@ export const page: PageContent = {
     },
     {
       type: "prose",
-      heading: "Proof: Hunter Panels",
+      heading: "Proof: Dynamics CRM support for a manufacturer",
       paragraphs: [
-        "Hunter Panels is a manufacturer that works with MP-365 on Dynamics CRM support. The work aligns the platform with how the business runs, cuts manual work and improves performance.",
+        "MP-365 supports Dynamics CRM for a manufacturer. The work aligns the platform with how the business runs, cuts manual work and improves performance.",
         "Read the broader set of results on the [clients page](/clients/).",
       ],
     },
@@ -152,7 +152,7 @@ export const page: PageContent = {
     },
     {
       q: "Can MP-365 take over a Dynamics 365 setup we already have?",
-      a: "Yes. MP-365 reviews your existing configuration, finds what slows people down, and fixes it in priority order. It works this way with current clients such as Hunter Panels, where the focus is aligning the platform with the business and cutting manual work.",
+      a: "Yes. MP-365 reviews your existing configuration, finds what slows people down, and fixes it in priority order. It works this way with current clients, such as one manufacturer where the focus is aligning the platform with the business and cutting manual work.",
     },
   ],
   closing:

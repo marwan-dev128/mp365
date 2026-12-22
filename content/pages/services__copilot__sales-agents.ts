@@ -177,7 +177,7 @@ export const page: PageContent = {
       heading: "Proof: one lead process with live dashboards",
       paragraphs: [
         "MP-365 built lead tracking for a client with one lead process and dashboards for marketing and sales leaders. The aim was to replace spreadsheet reporting with a single, trusted view of every lead.",
-        "That work is the foundation sales agents need: consistent lead sources, statuses and owners. See the [client results page](/clients/) for named projects.",
+        "That work is the foundation sales agents need: consistent lead sources, statuses and owners. See the [client results page](/clients/) for more projects.",
       ],
     },
     {

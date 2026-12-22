@@ -81,9 +81,9 @@ export const page: PageContent = {
     },
     {
       type: "prose",
-      heading: "Proof: Carlisle Construction",
+      heading: "Proof: Dynamics and SharePoint stabilized for a construction company",
       paragraphs: [
-        "Carlisle Construction is a construction client of MP-365. MP-365 stabilized its Dynamics and SharePoint operations without a long discovery phase, so the team could keep working on projects while the platform was brought under control.",
+        "MP-365 stabilized Dynamics and SharePoint operations for a construction company without a long discovery phase, so the team could keep working on projects while the platform was brought under control.",
       ],
     },
     {

@@ -171,7 +171,7 @@ export const page: PageContent = {
       heading: "Proof: live dashboards that replaced hand-built sales reports",
       paragraphs: [
         "One MP-365 client lacked a single sales process, and reports were compiled by hand each month. MP-365 set up one tracking process and live dashboards for leadership, so the numbers came straight from the system. A second client got one lead process and dashboards for marketing and sales leaders.",
-        "For named client results, see the [clients page](/clients/).",
+        "For more client results, see the [clients page](/clients/).",
       ],
     },
     {

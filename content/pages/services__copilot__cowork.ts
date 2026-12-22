@@ -173,7 +173,7 @@ export const page: PageContent = {
       heading: "Proof: a simpler security model for a manufacturer",
       paragraphs: [
         "MP-365 built a modern intranet for a manufacturing client with a clear information architecture, a simpler security model and faster content updates. A simpler model matters for Cowork, because every action it takes depends on what the user can already reach.",
-        "The [clients page](/clients/) lists named projects.",
+        "The [clients page](/clients/) covers more client work.",
       ],
     },
     {

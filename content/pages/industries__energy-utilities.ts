@@ -105,7 +105,7 @@ export const page: PageContent = {
       heading: "Proof: case tracking from a similar project",
       paragraphs: [
         "At another organization, MP-365 replaced email-based support with a single case system that shows each issue's owner, status and urgency. The client and industry are withheld, and the project was not in energy or utilities. It shows the pattern a utility service desk would use.",
-        "See the results MP-365 can name on the [clients page](/clients/).",
+        "See more results on the [clients page](/clients/).",
       ],
     },
     {

@@ -137,8 +137,8 @@ export const page: PageContent = {
       type: "prose",
       heading: "Dynamics 365 CRM work MP-365 has delivered",
       paragraphs: [
-        "MP-365 supports Dynamics CRM for Hunter Panels, a manufacturer. The work aligns the platform with how the business operates, cuts manual work and improves performance.",
-        "For OTIS Elevator, MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero. MP-365 also manages and supports Dynamics 365 CRM for the US Department of Transportation. See the [clients page](/clients/) for more.",
+        "MP-365 supports Dynamics CRM for a manufacturer. The work aligns the platform with how the business operates, cuts manual work and improves performance.",
+        "For an elevator company, MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero. MP-365 also manages and supports Dynamics 365 CRM for a federal agency. See the [clients page](/clients/) for more.",
       ],
     },
     {
@@ -181,7 +181,7 @@ export const page: PageContent = {
     },
     {
       q: "Can MP-365 take over a Dynamics 365 system someone else built?",
-      a: "Yes. MP-365 starts by reviewing the environment: apps, security roles, workflows, plug-ins, integrations and data quality. It then stabilizes what exists before changing anything. For Carlisle Construction, MP-365 stabilized Dynamics and SharePoint operations within a week and skipped a long discovery phase.",
+      a: "Yes. MP-365 starts by reviewing the environment: apps, security roles, workflows, plug-ins, integrations and data quality. It then stabilizes what exists before changing anything. For a construction company, MP-365 stabilized Dynamics and SharePoint operations within a week and skipped a long discovery phase.",
     },
     {
       q: "Is ERP work part of Dynamics 365 CRM consulting?",

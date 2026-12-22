@@ -11,17 +11,18 @@ Facts the published pages leave out until the client confirms them. Pages are wr
 - **Timelines:** the "Typical timeline" row in At a glance is hidden on every service page until figures exist.
 - **Microsoft Solutions Partner:** the exact designation names, for About.
 - **LinkedIn:** the schema and footer use `linkedin.com/company/mp-365/`. Confirm it, or switch to `modern-partners-365`.
-- **Contact details:** the site keeps info@mp-365.com, the phone number and the Vernon, CT address. The plan's facts bank lists only a personal email.
+- **Contact details:** the site keeps info@mp-365.com and the phone number. The client asked for no address and no mention of Connecticut anywhere (December 2026). The plan's facts bank lists only a personal email.
 
 ## Proof to add
 
 - **Testimonials:** exact wording for Jennifer Teeple (Carlisle Construction) and Brian Schetzel (OTIS Elevator). `/clients/` has no testimonials section until then.
-- **Connecticut Department of Public Health:** scope and result. The `/clients/` row is generic.
+- **State public health agency:** scope and result. The `/clients/` row is generic.
 - **Copilot:** no Copilot client result exists yet, so the Copilot pages use the nearest related project.
 - **SharePoint supplier and partner portals:** no client story exists, so the page has no proof section.
 - **Power Apps and Power Pages:** only anonymous stories are available.
 - **Customer Insights, Exchange, OneDrive and both tenant migration pages:** no matching client story exists, so these pages use an anonymous story or have no proof section.
-- **Client logos:** the marquee in `store/clients.json` predates the plan and includes Blue Buffalo, Intellinet, Post University, Spyglass MTG and State of Connecticut. OTIS Elevator, US Department of Transportation and Connecticut Department of Public Health have no logo in it.
+- **Client logos:** the marquee in `store/clients.json` predates the plan and includes Blue Buffalo, Intellinet, Post University and Spyglass MTG. OTIS Elevator and US Department of Transportation have no logo in it.
+- **Client names:** the client wants each name once, in the clients section only (the logo strip and the `/clients/` logo wall). Services, solutions, industries and every other section say the industry instead.
 
 ## Facts to re-check before launch
 

@@ -144,7 +144,7 @@ export function IndustryHero({
                 </span>
                 <span className="text-mp-muted">•</span>
                 <span className="text-mp-muted font-normal">
-                  Vernon, CT
+                  United States
                 </span>
               </div>
             </div>

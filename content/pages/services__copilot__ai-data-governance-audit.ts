@@ -180,7 +180,7 @@ export const page: PageContent = {
       heading: "Proof: access control with approvals and reports",
       paragraphs: [
         "For one client, MP-365 set up CRM access control with an approval process, documented access levels and automatic access reports. The same habits drive this audit: someone approves access, the levels are written down and reports show drift.",
-        "The [clients page](/clients/) lists named projects.",
+        "The [clients page](/clients/) covers more client work.",
       ],
     },
     {

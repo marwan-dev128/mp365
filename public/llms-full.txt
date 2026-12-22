@@ -19,16 +19,16 @@ MP-365 is a Microsoft Solutions Partner that delivers Dynamics 365 consulting fo
 
 ### Why teams choose MP-365 for Dynamics 365 and Microsoft 365
 - A small, senior team. You work with specialists who do the work, not layers of management and slow processes.
-- Fast starts. MP-365 jumps into the problem first. Carlisle Construction had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.
+- Fast starts. MP-365 jumps into the problem first. A construction company had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.
 - Hands-on delivery. The team builds a working first version early, then refines it with your users instead of writing long planning documents.
 - A Microsoft focus. MP-365 (Modern Partners 365) works on Dynamics 365, Microsoft 365, Power Platform and Copilot. About MP-365 explains the company and its partner status.
 - Your time comes first. The aim is that your people spend their time on the business, not on the system.
 
 ### Proof: Dynamics 365 client results
-- OTIS Elevator: MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero.
-- Carlisle Construction: Dynamics and SharePoint operations were stabilized within a week.
-- Hunter Panels: Dynamics CRM support aligned the platform with how the business works, cut manual work and improved performance.
-- More detail: the client results and case studies page lists every client, including federal and state government work.
+- Elevator company: MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero.
+- Construction company: Dynamics and SharePoint operations were stabilized within a week.
+- Manufacturer: Dynamics CRM support aligned the platform with how the business works, cut manual work and improved performance.
+- More detail: the client results and case studies page covers more work, including federal and state government.
 
 ### How MP-365 runs a project in four steps
 1. Understand the problem: MP-365 learns how your team works today and what is going wrong.
@@ -63,7 +63,7 @@ A: No. MP-365 offers three engagement models: Ad hoc, Standard and Dedicated. Ad
 Q: What happens on a discovery call?
 A: You describe the problem, the systems involved and what a good result looks like. MP-365 asks questions about users, data and deadlines, then tells you whether it is a fit and what the next step would be. You do not need to prepare documents.
 Q: Can MP-365 take over an existing Dynamics 365 system?
-A: Yes. MP-365 often supports and improves systems that already exist. For OTIS Elevator it provides platform and operations leadership for Dynamics, and for Hunter Panels it supports a CRM so the platform matches the business. Support work starts by understanding the setup, then fixing and confirming.
+A: Yes. MP-365 often supports and improves systems that already exist. For an elevator company it provides platform and operations leadership for Dynamics, and for a manufacturer it supports a CRM so the platform matches the business. Support work starts by understanding the setup, then fixing and confirming.
 
 MP-365 gives mid-size and enterprise teams Dynamics 365 consulting from a small, senior group that starts fast and stays hands-on. Pick the area that matches your problem, or tell the team what is going wrong and let them point you to the right starting place. To start from a business problem or your sector, see Microsoft solutions or solutions by industry.
 
@@ -262,15 +262,15 @@ Dynamics 365 implementation cost becomes clear once the scope is clear. Use the 
 ## Dynamics 365 Case Studies and Client Results
 URL: https://mp-365.com/clients/
 
-These Dynamics 365 case studies show who MP-365 works with and what changed for them. Clients include construction, manufacturing and elevator companies, plus federal and state government agencies. Below you find named client results first, then the kinds of problems MP-365 solves.
+These Dynamics 365 case studies show who MP-365 works with and what changed for them. Clients include construction, manufacturing and elevator companies, plus federal and state government agencies. Below you find results by industry first, then the kinds of problems MP-365 solves.
 
-### Dynamics 365 case studies: results by client
-Client | Industry | What MP-365 did | Result
-Carlisle Construction | Construction | Stepped into Dynamics and SharePoint operations with no long discovery phase. | Operations were stabilized within a week.
-Hunter Panels | Manufacturing | Supports Dynamics CRM so the platform fits how the business works. | Less manual work and better performance.
-OTIS Elevator | Elevator and facilities | Provides platform and operations leadership for Dynamics. | Deployments dropped from 13 hours to 4, and manual errors fell to near zero.
-US Department of Transportation | Federal government | Manages and supports Dynamics 365 CRM. | Ongoing support of the agency's CRM platform.
-Connecticut Department of Public Health | State government | Client work for a state agency. | State government work.
+### Dynamics 365 case studies: results by industry
+Industry | What MP-365 did | Result
+Construction | Stepped into Dynamics and SharePoint operations with no long discovery phase. | Operations were stabilized within a week.
+Manufacturing | Supports Dynamics CRM so the platform fits how the business works. | Less manual work and better performance.
+Elevator and facilities | Provides platform and operations leadership for Dynamics. | Deployments dropped from 13 hours to 4, and manual errors fell to near zero.
+Federal government | Manages and supports Dynamics 365 CRM. | Ongoing support of the agency's CRM platform.
+State government | Client work for a public health agency. | State government work.
 
 ### Who MP-365 works with
 MP-365 works with mid-size and enterprise organizations that run on Microsoft. Typical clients are in construction, manufacturing, healthcare and elevator and facilities services, along with federal and state government agencies.
@@ -325,19 +325,19 @@ What MP-365 built and the result: integrations with logging and alerts, service 
 
 ### Frequently Asked Questions
 Q: Who does MP-365 work with?
-A: MP-365 works with mid-size and enterprise organizations. Named clients include Carlisle Construction, Hunter Panels, OTIS Elevator, the US Department of Transportation and the Connecticut Department of Public Health. The industries covered are construction, manufacturing, healthcare, elevator and facilities, and government.
+A: MP-365 works with mid-size and enterprise organizations. The industries covered are construction, manufacturing, healthcare, elevator and facilities, and federal and state government. The organizations shown on this page are ones the team has worked with.
 Q: What results has MP-365 delivered?
-A: At OTIS Elevator, Dynamics deployments dropped from 13 hours to 4, and manual errors fell to near zero. Carlisle Construction had its Dynamics and SharePoint operations stabilized within a week. Hunter Panels cut manual work and improved performance.
+A: For an elevator company, Dynamics deployments dropped from 13 hours to 4, and manual errors fell to near zero. A construction company had its Dynamics and SharePoint operations stabilized within a week. A manufacturer cut manual work and improved performance.
 Q: Does MP-365 work with government agencies?
-A: Yes. Clients include federal and state government organizations. MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation, and it has worked with the Connecticut Department of Public Health. MP-365 makes no compliance promises on this page.
+A: Yes. Clients include federal and state government organizations. MP-365 manages and supports Dynamics 365 CRM for a federal agency, and it has worked with a state public health agency. MP-365 makes no compliance promises on this page.
 Q: Are these client results typical?
 A: Results depend on the starting point, the scope and how much your team can help. These cases show the kinds of change MP-365 aims for, such as fewer manual steps and faster releases. Your own result is agreed during scoping, not assumed from another client.
 Q: Can MP-365 fix a Dynamics 365 system that is already live?
-A: Yes. Several results here come from stepping into an existing system. MP-365 starts by understanding the setup, then fixes what matters most and confirms the result. Carlisle Construction saw its operations stabilized within a week.
+A: Yes. Several results here come from stepping into an existing system. MP-365 starts by understanding the setup, then fixes what matters most and confirms the result. One construction company saw its operations stabilized within a week.
 Q: Does MP-365 only work with Dynamics 365?
 A: No. The stories above also cover SharePoint upgrades, file share moves, intranets, workflow automation and release automation. Dynamics 365 is the core offering, and the services overview lists everything MP-365 does around it.
 Q: Are the problem-and-result stories real?
-A: Yes. They describe real kinds of work MP-365 has delivered, with client details removed. The named clients appear in the results table. The anonymous stories show the pattern of problem, solution and result without identifying the organization.
+A: Yes. They describe real kinds of work MP-365 has delivered, with client details removed. The results table gives the industry behind each result. The stories show the pattern of problem, solution and result without identifying the organization.
 Q: How do I know MP-365 can handle a project my size?
 A: MP-365 works with mid-size and enterprise organizations, including federal and state agencies. In a discovery call you describe your users, systems and data, and MP-365 tells you plainly whether it is a fit. Contact MP-365 to start that conversation.
 Q: What does it cost to get results like these?
@@ -353,7 +353,7 @@ URL: https://mp-365.com/about/
 MP-365 (Modern Partners 365) is a Microsoft Solutions Partner for Dynamics 365, Microsoft 365 and Copilot. The MP-365 Microsoft partner team is small, senior and hands-on, and it works with mid-size and enterprise organizations.
 
 ### Who MP-365 is
-MP-365 is a focused team of Microsoft specialists based in Vernon, Connecticut. It specializes in Dynamics 365 Sales and Customer Service, integrations that connect the CRM to ERP systems, Power Platform, SharePoint automation and Copilot.
+MP-365 is a focused team of Microsoft specialists that works with companies across the United States. It specializes in Dynamics 365 Sales and Customer Service, integrations that connect the CRM to ERP systems, Power Platform, SharePoint automation and Copilot.
 The company is not a large consulting firm with layers of management and slow-moving processes. The team's goal is simple: your people spend their time on the business, not on the system.
 
 ### What an MP-365 Microsoft partner relationship looks like
@@ -362,7 +362,7 @@ For you, the partnership means one team that knows the Microsoft stack across Dy
 
 ### How the MP-365 team works
 - Focused specialists. Each project is handled by people who work on Microsoft products every day.
-- Fast starts. The team jumps in quickly. Carlisle Construction had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.
+- Fast starts. The team jumps in quickly. A construction company had its Dynamics and SharePoint operations stabilized within a week, with no long discovery phase.
 - A working first version early. Project work builds a quick minimum viable product, then validates and refines it with your users before deployment and hand-off.
 - Support that fixes and confirms. Support work follows four steps: understand, jump in, fix and confirm, then brief you.
 - Respect for your time. Your time is the most valuable asset in the project, so the team works around your schedule and keeps you briefed.
@@ -380,7 +380,7 @@ Microsoft Copilot readiness, rollout and custom Copilot agents | Offer cybersecu
 Power Platform apps, portals, automation and reporting | Build general custom software or web design
 
 ### Proof from client work
-At OTIS Elevator, MP-365 provides platform and operations leadership for Dynamics, and deployments dropped from 13 hours to 4. At Hunter Panels, Dynamics CRM support cut manual work and improved performance. The full list, including government clients, is on the client results page.
+For an elevator company, MP-365 provides platform and operations leadership for Dynamics, and deployments dropped from 13 hours to 4. For a manufacturer, Dynamics CRM support cut manual work and improved performance. More results, including government work, are on the client results page.
 
 ### Telling MP-365 apart from similarly named companies
 Other companies use a similar name without the hyphen, including a few unrelated to Microsoft. This site belongs to Modern Partners 365, written as MP-365, a Microsoft Solutions Partner. If you are looking for the Microsoft partner, check the directory listing linked on this page.
@@ -391,13 +391,13 @@ A: MP-365 is short for Modern Partners 365. It is a Microsoft Solutions Partner 
 Q: What does a Microsoft Solutions Partner do?
 A: A Microsoft Solutions Partner is a company Microsoft recognizes for delivering solutions on its products. In MP-365's case, that means designing, building, integrating and supporting Dynamics 365, Microsoft 365, Power Platform and Copilot for clients, rather than selling the software itself.
 Q: How experienced is MP-365 with Dynamics 365?
-A: Dynamics 365 is MP-365's core work, with a focus on Sales and Customer Service and on integrations with ERP systems. Clients include OTIS Elevator, Hunter Panels and the US Department of Transportation. The client results page shows what the work delivered.
-Q: Where is MP-365 based?
-A: MP-365 is based in Vernon, Connecticut, in the United States. The contact details and the Microsoft partner directory listing are on this page, so you can verify the company, check its partner profile and reach the team directly.
+A: Dynamics 365 is MP-365's core work, with a focus on Sales and Customer Service and on integrations with ERP systems. Clients include an elevator company, a manufacturer and a federal agency. The client results page shows what the work delivered.
+Q: Where does MP-365 work?
+A: MP-365 works with clients across the United States, and most of the work runs remotely. The contact details and the Microsoft partner directory listing are on this page, so you can verify the company, check its partner profile and reach the team directly.
 Q: Is MP-365 the same as companies with a similar name?
 A: No. Other companies use a similar name without the hyphen. This website belongs to Modern Partners 365, an independent Microsoft Solutions Partner. The Microsoft partner directory link on this page lets you confirm the right company.
 Q: Does MP-365 work with government agencies?
-A: Yes. Clients include federal and state government organizations, among them the US Department of Transportation and the Connecticut Department of Public Health. MP-365 does not make compliance claims on this site.
+A: Yes. Clients include federal and state government organizations, among them a federal agency whose Dynamics 365 CRM the team supports and a state public health agency. MP-365 does not make compliance claims on this site.
 Q: What does MP-365 not do?
 A: MP-365 does not implement ERP systems, resell Microsoft licenses, run help desks, provide cybersecurity or build general custom software. It connects Dynamics 365 to ERP systems such as Business Central, and it builds with Power Apps and Power Pages, which are low-code tools.
 Q: Who will I work with on a project?
@@ -437,8 +437,8 @@ Q: What should I know before I write?
 A: You do not need a formal brief. A short description of the problem, the Microsoft products you use and your deadline is enough. The estimator on the pricing page can also help you size the project first.
 Q: Can I ask about a single small issue?
 A: Yes. The Ad hoc engagement model has no commitment, no minimum and no retainer, so you pay only when you engage MP-365. Describe the issue in your message, and the team will tell you whether it can help. See the services overview for the range of work.
-Q: Where is MP-365 based?
-A: MP-365 is based in Vernon, Connecticut, and works with clients across the United States. Most of the work runs remotely, so your location does not limit the project. The office address and phone number are on this page.
+Q: Does MP-365 work with companies in my state?
+A: Yes. MP-365 works with clients across the United States, and most of the work runs remotely, so your location does not limit the project. Use the form, the email address or the phone number on this page to reach the team.
 
 To contact MP-365, send a short message about the problem you want solved. The team reads it, replies with next steps and, if it is a fit, scopes the work with you.
 
@@ -488,8 +488,8 @@ The cost of a Dynamics 365 CRM project depends on scope: the number of processes
 Dynamics 365 license fees are separate. You pay them to Microsoft or to your license provider, and MP-365 does not resell licenses.
 
 ### Dynamics 365 CRM work MP-365 has delivered
-MP-365 supports Dynamics CRM for Hunter Panels, a manufacturer. The work aligns the platform with how the business operates, cuts manual work and improves performance.
-For OTIS Elevator, MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero. MP-365 also manages and supports Dynamics 365 CRM for the US Department of Transportation. See the clients page for more.
+MP-365 supports Dynamics CRM for a manufacturer. The work aligns the platform with how the business operates, cuts manual work and improves performance.
+For an elevator company, MP-365 provides platform and operations leadership for Dynamics. Deployments dropped from 13 hours to 4, and manual errors fell to near zero. MP-365 also manages and supports Dynamics 365 CRM for a federal agency. See the clients page for more.
 
 ### Microsoft services that sit around the CRM
 Most CRM projects touch other Microsoft tools. Power BI dashboards replace spreadsheet reports. Power Automate removes repetitive steps such as approvals and notifications. Power Pages gives customers a portal on top of CRM data, and Data Quality Management cleans up duplicates before they spread.
@@ -511,7 +511,7 @@ A: A Microsoft Dynamics 365 consultant studies how your team works, then configu
 Q: Do you need Sales, Customer Service and Customer Insights together?
 A: No. Each app works alone, and most clients start with one. They do share the same customer records, so adding a second app later is simpler than starting a new system. MP-365 usually recommends the app that fixes your most expensive problem first.
 Q: Can MP-365 take over a Dynamics 365 system someone else built?
-A: Yes. MP-365 starts by reviewing the environment: apps, security roles, workflows, plug-ins, integrations and data quality. It then stabilizes what exists before changing anything. For Carlisle Construction, MP-365 stabilized Dynamics and SharePoint operations within a week and skipped a long discovery phase.
+A: Yes. MP-365 starts by reviewing the environment: apps, security roles, workflows, plug-ins, integrations and data quality. It then stabilizes what exists before changing anything. For a construction company, MP-365 stabilized Dynamics and SharePoint operations within a week and skipped a long discovery phase.
 Q: Is ERP work part of Dynamics 365 CRM consulting?
 A: No. ERP projects are outside MP-365 scope. The team connects Dynamics 365 to the ERP you already run, such as Business Central, so orders, customers and invoices move between the two without double entry. See Dynamics 365 Integration Services for the scope.
 Q: Who pays for Dynamics 365 licenses?
@@ -1117,7 +1117,7 @@ SharePoint consulting cost depends on scope, not on a fixed rate card. The main 
 Microsoft licenses are paid separately to Microsoft or your license provider, and MP-365 does not resell them. Most Microsoft 365 business and enterprise plans already include SharePoint. See the MP-365 pricing page for how engagements are structured.
 
 ### Proof from SharePoint projects
-At Carlisle Construction, MP-365 stabilized Dynamics 365 and SharePoint operations without a long discovery phase. The team started on the live problems first. See client results for more.
+At a construction company, MP-365 stabilized Dynamics 365 and SharePoint operations without a long discovery phase. The team started on the live problems first. See client results for more.
 MP-365 has also upgraded SharePoint 2007, 2010, 2013 and 2016 environments to Microsoft 365 in stages for financial and manufacturing companies. Another project moved file shares holding hundreds of thousands of files into organized SharePoint libraries with metadata, version control and workflows.
 
 ### How SharePoint connects to the rest of Microsoft 365
@@ -1724,8 +1724,8 @@ Skip the early steps only if you have already cleaned up site permissions and sh
 5. Add agents where the pilot shows a need: Configure the Dynamics 365 agents or build a Copilot Studio agent for the one process that earned it.
 6. Train and hand off: Teach each role the prompts and habits that fit its work, then document what MP-365 set up.
 
-### Proof: a stable Dynamics 365 platform for OTIS Elevator
-Agents and Copilot rely on a platform that behaves predictably. MP-365 provides platform and operations leadership for Dynamics 365 at OTIS Elevator, where deployments dropped from 13 hours to 4 and manual errors fell to near zero.
+### Proof: a stable Dynamics 365 platform for an elevator company
+Agents and Copilot rely on a platform that behaves predictably. MP-365 provides platform and operations leadership for Dynamics 365 at an elevator company, where deployments dropped from 13 hours to 4 and manual errors fell to near zero.
 See all MP-365 client results.
 
 ### What Copilot consulting costs
@@ -1827,7 +1827,7 @@ The work uses the SharePoint admin center, the Microsoft 365 admin center and Sh
 
 ### Proof: moving messy files into governed libraries
 MP-365 moved a client's file shares with hundreds of thousands of files into organized SharePoint libraries with metadata, version control and workflows. That work is the same cleanup readiness points to: clear structure, known owners and files that are easy to classify.
-You can see named clients on the MP-365 clients page.
+You can see who MP-365 works with on the MP-365 clients page.
 
 ### When a readiness assessment is not the right fit
 A full assessment is more than you need if you have a small tenant, a handful of sites and clear permissions already. In that case a short permissions and data access review may be enough. It is also the wrong tool if you want help choosing between AI vendors, because MP-365 works only with Microsoft Copilot.
@@ -1930,7 +1930,7 @@ The agent's output depends on your pipeline setup, so most clients pair this wor
 
 ### Proof: one lead process with live dashboards
 MP-365 built lead tracking for a client with one lead process and dashboards for marketing and sales leaders. The aim was to replace spreadsheet reporting with a single, trusted view of every lead.
-That work is the foundation sales agents need: consistent lead sources, statuses and owners. See the client results page for named projects.
+That work is the foundation sales agents need: consistent lead sources, statuses and owners. See the client results page for more projects.
 
 ### When sales agents are not the right fit
 Sales agents are a poor fit when lead volume is low, when your CRM data is unreliable or when your sellers do not use Dynamics 365 Sales. Fix the process first in those cases. They also do not suit teams that cannot allow automated email, though research-only mode may still help. A broader readiness assessment is the better first step if your main worry is data access.
@@ -2019,7 +2019,7 @@ Microsoft bills agent usage separately, and the model depends on the type of age
 
 ### Proof: integrations that run on service accounts
 MP-365 built reliable integrations between Dynamics 365, ERP and marketing systems with logging and alerts, service accounts instead of personal accounts and secure password storage. Agents that call business systems need the same discipline, because a connection tied to one person's login breaks when that person leaves.
-Named projects are on the clients page.
+More client work is on the clients page.
 
 ### When a custom agent is not the right fit
 A custom agent is the wrong choice when the process changes weekly, when the data is scattered across unmanaged files or when a ready-made agent already covers the task. A readiness check on your data comes first in those cases, and the Microsoft 365 Copilot readiness assessment is the usual route. It is also not for projects that need a custom-coded application, which MP-365 does not build.
@@ -2112,7 +2112,7 @@ Microsoft documents Dynamics 365 Sales skills that work in Cowork, which ties th
 
 ### Proof: a simpler security model for a manufacturer
 MP-365 built a modern intranet for a manufacturing client with a clear information architecture, a simpler security model and faster content updates. A simpler model matters for Cowork, because every action it takes depends on what the user can already reach.
-The clients page lists named projects.
+The clients page covers more client work.
 
 ### When Copilot Cowork is not the right fit
 Cowork is not the right first step if your tenant has no Microsoft 365 Copilot licenses, if sharing and permissions are unreviewed or if nobody owns the spending budget. Start with a Copilot readiness assessment in those cases. Cowork also cannot delete files in OneDrive or SharePoint, or read encrypted files, so tasks that need either are out of scope.
@@ -2216,7 +2216,7 @@ The review uses SharePoint Advanced Management, the SharePoint admin center, Mic
 
 ### Proof: access control with approvals and reports
 For one client, MP-365 set up CRM access control with an approval process, documented access levels and automatic access reports. The same habits drive this audit: someone approves access, the levels are written down and reports show drift.
-The clients page lists named projects.
+The clients page covers more client work.
 
 ### When this audit is not the right fit
 This audit is not a cybersecurity assessment, a threat review or a compliance certification. MP-365 does not provide those services, so look to a specialist security provider if you need them. A smaller tenant with tidy permissions may only need the broader Copilot readiness assessment, and teams about to launch an agentic assistant should also read about Copilot Cowork rollout.
@@ -2287,7 +2287,7 @@ Power Platform governance decides which connectors, environments and makers are 
 MP-365 sets up this structure early. A department head can still build a quick app, but the app cannot send customer records to a personal mailbox or an unapproved service.
 
 ### Proof: Power Platform work in client environments
-MP-365 provides Dynamics support for Hunter Panels, a manufacturer, where the aim is to align the platform with the business, cut manual work and improve performance. At OTIS Elevator, MP-365 leads platform and operations for Dynamics, and deployments dropped from 13 hours to 4 while manual errors fell to near zero.
+MP-365 provides Dynamics support for a manufacturer, where the aim is to align the platform with the business, cut manual work and improve performance. At an elevator company, MP-365 leads platform and operations for Dynamics, and deployments dropped from 13 hours to 4 while manual errors fell to near zero.
 Those results come from the same habit that drives Power Platform projects: find the manual step, replace it and measure the change. See more on the clients page.
 
 ### Related Dynamics 365 and Copilot work
@@ -2390,7 +2390,7 @@ The main cost drivers are the number of screens, the number of data sources and 
 
 ### Proof: replacing email-based tracking with one system
 One MP-365 client ran support through email. MP-365 moved case tracking into one system that shows the owner, status and urgency of every case. That is the shape of work Power Apps suits: one record per item and a clear owner.
-For named client results, see the clients page.
+For more client results, see the clients page.
 
 ### When a Power App is not the right fit
 A Power App is not the right fit if the process is already handled well in Dynamics 365 or SharePoint without extra screens. It is also wrong for public-facing sites, where Power Pages is the tool, and for pure reporting, where Power BI fits better.
@@ -2489,8 +2489,8 @@ A Dynamics 365 portal usually combines Power Pages, Dataverse and one or more Dy
 Power Automate adds approvals and notifications, and Microsoft Entra handles sign-in. Power BI can report on portal activity using the same Dataverse data.
 
 ### Proof: access control experience that carries into portals
-A portal exposes CRM data to outsiders, so how access is governed matters. MP-365 supports Dynamics 365 CRM for the US Department of Transportation, and has built CRM access control for another client with an approval process, documented access levels and automatic access reports.
-That discipline is the same one a Power Pages portal needs: know who can see what, and prove it. See the clients page for named work.
+A portal exposes CRM data to outsiders, so how access is governed matters. MP-365 supports Dynamics 365 CRM for a federal agency, and has built CRM access control for another client with an approval process, documented access levels and automatic access reports.
+That discipline is the same one a Power Pages portal needs: know who can see what, and prove it. See the clients page for more client work.
 
 ### What MP-365 does and does not take on
 MP-365 designs permission models and checks that each role sees only what it should. It does not provide cybersecurity services, and it does not certify a portal against compliance frameworks. If your sector has formal requirements, your compliance team signs off alongside the build.
@@ -2590,7 +2590,7 @@ MP-365 builds with Power Automate cloud flows, Microsoft Dataverse, SharePoint, 
 Administrators control which connectors flows may use through Power Platform data policies. MP-365 checks your policies before building so a flow does not fail at deployment.
 
 ### Proof: automation that cut deployment time
-MP-365 leads platform and operations for Dynamics at OTIS Elevator. Deployments went from 13 hours to 4, and manual errors fell to near zero. The principle is the one behind every flow MP-365 builds: replace a repeated manual step with a repeatable one.
+MP-365 leads platform and operations for Dynamics at an elevator company. Deployments went from 13 hours to 4, and manual errors fell to near zero. The principle is the one behind every flow MP-365 builds: replace a repeated manual step with a repeatable one.
 Read more on the clients page.
 
 ### When Power Automate is not the right fit
@@ -2695,7 +2695,7 @@ Licensing for Power BI is set by Microsoft and is separate from consulting fees.
 
 ### Proof: live dashboards that replaced hand-built sales reports
 One MP-365 client lacked a single sales process, and reports were compiled by hand each month. MP-365 set up one tracking process and live dashboards for leadership, so the numbers came straight from the system. A second client got one lead process and dashboards for marketing and sales leaders.
-For named client results, see the clients page.
+For more client results, see the clients page.
 
 ### How to choose among Power BI consulting companies
 Choose a Power BI partner that asks about decisions before charts and that can explain your source data. Ask who will build the model, how they check totals against source systems and what you own at handover. Ask also how they handle security, since many dashboards fail on access rather than design.
@@ -3341,7 +3341,7 @@ Two upcoming projects change the order. If you plan a Microsoft 365 Copilot roll
 
 ### Proof from a data governance engagement
 In one MP-365 engagement, Dynamics 365 access was granted by email and nobody could say who held which role. MP-365 introduced an approval process, documented the access levels and set up automatic access reports. Access now follows a written process instead of memory.
-The company stays anonymous in this example. See the Clients page for named results across other projects.
+The company stays anonymous in this example. See the Clients page for results across other projects.
 
 ### Data governance work that connects to other MP-365 services
 Permissions drive the design of intranets and portals. The SharePoint Search & Information Architecture service structures content so that access follows the structure. Teams that inherit another company's tenant after a deal often start governance from scratch, which is where M&A tenant migration and this service meet.
@@ -3538,7 +3538,7 @@ Integrations need the same discipline. When another system writes into Dynamics 
 - Ownership plan: Named table owners and a review checklist.
 
 ### Proof: one process and clean numbers
-In one MP-365 sales tracking project, scattered spreadsheets and inconsistent records gave way to one sales process in Dynamics 365 with live dashboards for leadership. Dashboards only work when the underlying records are consistent. In another project, MP-365 built reliable integrations between the CRM and ERP and marketing systems with logging and alerts, so errors surfaced instead of quietly creating bad records. See the Clients page for named results.
+In one MP-365 sales tracking project, scattered spreadsheets and inconsistent records gave way to one sales process in Dynamics 365 with live dashboards for leadership. Dashboards only work when the underlying records are consistent. In another project, MP-365 built reliable integrations between the CRM and ERP and marketing systems with logging and alerts, so errors surfaced instead of quietly creating bad records. See the Clients page for more results.
 
 ### When CRM cleanup is not the right fit
 CRM cleanup is not the right move when the real problem is process, not data. If reps skip fields because the process does not fit their work, new mess will follow any cleanup. MP-365 raises that early and may recommend a Dynamics 365 configuration fix first. Cleanup is also not enough for organizations that need a full master data management platform across many systems, which is a different project.
@@ -3610,8 +3610,8 @@ MP-365 scores each application on business value, technical health and dependenc
 7. Automate releases: Set up pipelines so future changes move through test and into production the same way every time.
 8. Retire the old servers and hand over: Document the new setup, switch off the old environment and train your team to run it.
 
-### Proof from release automation at OTIS Elevator
-At OTIS Elevator, MP-365 provided platform and operations leadership for Dynamics, which made deployments faster and smoother. A deployment that took 13 hours now takes 4, and manual errors fell to near zero. The DevOps & Release Automation page explains the approach. More results are on the Clients page.
+### Proof: release automation at an elevator company
+At an elevator company, MP-365 provided platform and operations leadership for Dynamics, which made deployments faster and smoother. A deployment that took 13 hours now takes 4, and manual errors fell to near zero. The DevOps & Release Automation page explains the approach. More results are on the Clients page.
 
 ### Related work across MP-365 services
 SharePoint farms that run on Server 2016 or 2019 are covered by SharePoint Migration, and the full list of service areas is on the Services page.
@@ -3712,7 +3712,7 @@ Power Apps and Dataverse | Replacement for form and workflow applications
 Azure DevOps and GitHub Actions | Automated deployment for migrated applications
 
 ### Proof from staged Microsoft migrations
-MP-365 has moved SharePoint from 2007, 2010, 2013 and 2016 to Microsoft 365 in stages for financial and manufacturing clients, and has moved Dynamics 365 from on-premises to the cloud with zero data loss as the goal. The staged method, where each stage is tested before the next begins, is the same one used for applications. See the Clients page for named results.
+MP-365 has moved SharePoint from 2007, 2010, 2013 and 2016 to Microsoft 365 in stages for financial and manufacturing clients, and has moved Dynamics 365 from on-premises to the cloud with zero data loss as the goal. The staged method, where each stage is tested before the next begins, is the same one used for applications. See the Clients page for more results.
 
 ### When legacy migration is not the right fit
 Legacy migration is not the right fit when the application should be retired, when it runs on a non-Microsoft stack, or when the real need is a new product. MP-365 will say so in the assessment. Retiring an unused application is cheaper than moving it. For ongoing hosting and support, work with a managed services provider, since MP-365 does not offer those services.
@@ -3810,8 +3810,8 @@ Release notes tell users what changed and what to try. Each note lists the items
 - Release notes template: A short format your team can fill in each time.
 - Runbook and training: A one-page guide and a live walkthrough for makers and admins.
 
-### Proof from OTIS Elevator and CRM deployments
-At OTIS Elevator, MP-365 gave platform and operations leadership for Dynamics, and deployments fell from 13 hours to 4, with manual errors reduced to near zero. In another engagement, MP-365 set up automatic deployment, a reliable QA cycle, release notes and a trackable backlog for a CRM. Both follow the pattern on this page. The Clients page has more results.
+### Proof: release automation for an elevator company and a CRM
+At an elevator company, MP-365 gave platform and operations leadership for Dynamics, and deployments fell from 13 hours to 4, with manual errors reduced to near zero. In another engagement, MP-365 set up automatic deployment, a reliable QA cycle, release notes and a trackable backlog for a CRM. Both follow the pattern on this page. The Clients page has more results.
 
 ### When this service is not the right fit
 A full DevOps setup is not worth it for a small tenant with one maker and a handful of simple apps. A manual process with a checklist may be enough, and MP-365 will say so. Teams that want software engineering for non-Microsoft products should look elsewhere, since MP-365 focuses on Dynamics 365 and Power Platform.
@@ -3935,7 +3935,7 @@ A: MP-365 can still help if your needs match the tools. Dynamics 365, Microsoft 
 Q: Does MP-365 promise compliance for regulated industries?
 A: No. MP-365 does not certify systems or promise compliance with any regulation. It sets up permission models, access audits and document control inside Microsoft tools. Your compliance team decides which rules apply and whether the setup meets them, so involve that team early in any project.
 Q: Is the work different for a federal agency than for a private company?
-A: The tools are the same, but the access rules and approval steps are usually stricter for a federal agency. MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation. The setup centers on documented roles and clear records of who can see what.
+A: The tools are the same, but the access rules and approval steps are usually stricter for a federal agency. MP-365 already manages and supports Dynamics 365 CRM for one such agency. The setup centers on documented roles and clear records of who can see what.
 Q: Where should an industry team start?
 A: Start with the first service or solution listed for your industry in the table, since it addresses the most common challenge. Then review the full industry page for related work. If you are unsure, a short call with MP-365 can narrow it to one starting point.
 
@@ -4205,7 +4205,7 @@ Three things shorten a CRM go-live without cutting corners: templates, tested re
 MP-365 does not promise a fixed calendar, because scope, data quality and your team's availability change it. The first conversation sets out what the first release includes, so you can plan around it. Cost depends on the same factors, and the Pricing page explains how MP-365 engagements work.
 
 ### Proof: faster, steadier Dynamics deployments
-OTIS Elevator relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.
+An elevator company relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.
 In another CRM deployment, MP-365 set up automatic deployment, a reliable quality-assurance cycle, release notes and a backlog the team can track. The result was releases that no longer depended on one person's memory.
 
 ### Who this is not the right fit for
@@ -4289,8 +4289,8 @@ The riskiest part of a Dynamics 365 upgrade is what nobody remembers. A workflow
 That is why the plan is written from the inventory, not from a sales estimate. Effort follows what you find, and the Pricing page explains how MP-365 engagements work. When the move is done, DevOps & Release Automation keeps later changes tested and documented.
 
 ### Proof: Dynamics platforms MP-365 already runs
-OTIS Elevator relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.
-Hunter Panels, a manufacturer, uses MP-365 for Dynamics CRM support that aligns the platform with the business, cuts manual work and improves performance. The US Department of Transportation also relies on MP-365 to manage and support Dynamics 365 CRM.
+An elevator company relies on MP-365 for platform and operations leadership on Dynamics. Deployments became faster and smoother, dropping from 13 hours to 4, and manual errors fell to near zero.
+A manufacturer uses MP-365 for Dynamics CRM support that aligns the platform with the business, cuts manual work and improves performance. A federal agency also relies on MP-365 to manage and support Dynamics 365 CRM.
 
 ### When a migration is not the right fit
 A migration is not the right fit if your CRM is close to retirement and few people use it, or if you plan to replace it with a different product entirely. It also does not suit teams that expect every old customization to be copied exactly. MP-365 will tell you which parts of a classic design are better left behind.
@@ -4471,7 +4471,7 @@ A permission model for the final tenant | Each group sees the data it should, an
 Handoff notes for your administrators | Your team can run the result without MP-365.
 
 ### Proof: fast starts and large file moves
-Carlisle Construction asked MP-365 to steady its Dynamics and SharePoint operations. MP-365 stabilized them within a week, with no long discovery phase. That same fast, hands-on start suits a deal, where the calendar matters more than a thick planning document.
+A construction company asked MP-365 to steady its Dynamics and SharePoint operations. MP-365 stabilized them within a week, with no long discovery phase. That same fast, hands-on start suits a deal, where the calendar matters more than a thick planning document.
 In another client project, MP-365 moved file shares holding hundreds of thousands of files into organized SharePoint libraries with metadata, version control and workflows.
 
 ### Who this is not the right fit for
@@ -4557,7 +4557,7 @@ Documentation and an owner for each connection | Your team knows how the flow wo
 
 ### Proof: integrations with logging and alerts
 In client work, MP-365 has built integrations between the CRM and marketing systems that use logging and alerts, service accounts instead of personal accounts, and secure password storage. The result is connections that report their own failures instead of dropping records quietly.
-Hunter Panels, a manufacturer, uses MP-365 for Dynamics CRM support that cuts manual work and aligns the platform with the business.
+A manufacturer uses MP-365 for Dynamics CRM support that cuts manual work and aligns the platform with the business.
 
 ### Who this is not the right fit for
 This service is not the right fit if you want to replace every tool you own, or if the systems involved have no way to connect, such as software with no export or API. MP-365 connects Dynamics 365 to other tools. It does not build new software products from scratch.
@@ -4617,8 +4617,8 @@ Plant and office staff are not informed | A SharePoint intranet where product, p
 Dynamics 365 Sales treats a request for quote as an opportunity with a quote attached. The opportunity holds the customer, the stage and the owner. The quote holds the product lines, quantities and revisions, so a changed spec becomes a new version instead of a new email thread.
 MP-365 configures the stages to match your own process. A made-to-order manufacturer might add an engineering review. A distributor-led manufacturer might add a channel approval. Reminders and approvals can run through Power Automate, so late quotes surface before the customer asks.
 
-### Proof: Hunter Panels
-Hunter Panels is a manufacturer that works with MP-365 on Dynamics CRM support. The work aligns the platform with how the business runs, cuts manual work and improves performance.
+### Proof: Dynamics CRM support for a manufacturer
+MP-365 supports Dynamics CRM for a manufacturer. The work aligns the platform with how the business runs, cuts manual work and improves performance.
 Read the broader set of results on the clients page.
 
 ### Microsoft tools used in manufacturing CRM projects
@@ -4652,7 +4652,7 @@ A: Yes. Dynamics 365 runs in a browser and on phones, and Teams and SharePoint p
 Q: Who should own the CRM inside a manufacturing company?
 A: A sales operations or commercial lead should own it, with IT supporting access and integrations. Ownership matters because someone must decide on stages, required fields and reporting. MP-365 helps define those rules during setup and trains your owner to maintain them afterward.
 Q: Can MP-365 take over a Dynamics 365 setup we already have?
-A: Yes. MP-365 reviews your existing configuration, finds what slows people down, and fixes it in priority order. It works this way with current clients such as Hunter Panels, where the focus is aligning the platform with the business and cutting manual work.
+A: Yes. MP-365 reviews your existing configuration, finds what slows people down, and fixes it in priority order. It works this way with current clients, such as one manufacturer where the focus is aligning the platform with the business and cutting manual work.
 
 A CRM for manufacturing earns its place when quotes stop getting lost, distributor sales become visible and leaders trust the pipeline without asking for a spreadsheet. MP-365 builds that on Dynamics 365 and the Microsoft 365 tools you already use.
 
@@ -4696,7 +4696,7 @@ Permissions matter here. MP-365 sets access so a carrier contact list or a custo
 
 ### Proof: case tracking from a similar project
 MP-365 replaced email-based support at another organization with one case system that shows each issue's owner, status and urgency. The client and industry are withheld, and the project was not in logistics. The same pattern applies to a missed pickup or a damaged load.
-The clients page lists the results MP-365 can name.
+The clients page has more results from other industries.
 
 ### Microsoft tools used for logistics CRM
 Product | Role for a logistics company
@@ -4774,7 +4774,7 @@ Reports take too long to build | Live dashboards for request volume, age and res
 
 ### Proof: case tracking from a similar project
 At another organization, MP-365 replaced email-based support with a single case system that shows each issue's owner, status and urgency. The client and industry are withheld, and the project was not in energy or utilities. It shows the pattern a utility service desk would use.
-See the results MP-365 can name on the clients page.
+See more results on the clients page.
 
 ### Microsoft tools used for a utility CRM
 Product | Role for a utility
@@ -4837,8 +4837,8 @@ Project documents sprawl | Builds project libraries in SharePoint with metadata,
 Closeout hand-offs break | Links the CRM record to the project site and automates approvals and notices with Power Automate | Contract Management Automation
 Reporting costs days | Replaces spreadsheet reports with live Power BI dashboards on backlog and bids | Power BI Consulting & Dashboards
 
-### Proof: Carlisle Construction
-Carlisle Construction is a construction client of MP-365. MP-365 stabilized its Dynamics and SharePoint operations without a long discovery phase, so the team could keep working on projects while the platform was brought under control.
+### Proof: Dynamics and SharePoint stabilized for a construction company
+MP-365 stabilized Dynamics and SharePoint operations for a construction company without a long discovery phase, so the team could keep working on projects while the platform was brought under control.
 
 ### Microsoft tools used for construction work
 - Dynamics 365 Sales: bids, accounts, contacts and the pipeline.
@@ -4971,7 +4971,7 @@ Ongoing CRM support needs | Manages and supports the Dynamics 365 CRM so staff f
 Reports built by hand | Builds Power BI dashboards on live case and program data | Power BI Consulting & Dashboards
 
 ### Proof: federal and state government clients
-MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation, a federal client. It also works with the Connecticut Department of Public Health, a state government client.
+MP-365 manages and supports Dynamics 365 CRM for a federal agency. It also works with a state public health agency.
 In similar projects, MP-365 has replaced email-based support with case tracking that shows owner, status and urgency, and has set up CRM access control with an approval process and documented access levels.
 
 ### Microsoft tools used for government teams
@@ -4993,7 +4993,7 @@ For other sectors that use the same tools, see microsoft solutions by industry.
 Q: What should a government agency look for in a CRM?
 A: A government agency should look for case management, role-based access, an audit trail and document control that fits Microsoft 365. Reports for program leaders matter too. The goal is accountable service to the public, so confirm who can see each record and how changes are logged.
 Q: How do government teams use Dynamics 365?
-A: Government teams use Dynamics 365 to log requests as cases, assign owners and track status through closure. Staff see the history of a constituent or partner before responding. MP-365 supports Dynamics 365 CRM for a federal client, the US Department of Transportation.
+A: Government teams use Dynamics 365 to log requests as cases, assign owners and track status through closure. Staff see the history of a constituent or partner before responding. MP-365 supports Dynamics 365 CRM for a federal agency.
 Q: What is a government contracting CRM?
 A: A government contracting CRM tracks opportunities, agencies, contacts and proposals for companies that sell to the public sector. It differs from an agency CRM, which tracks constituents and cases. Dynamics 365 Sales can fit contractors who need a clear pipeline across agency buyers.
 Q: Is Dynamics 365 a good public sector CRM?
@@ -5003,7 +5003,7 @@ A: No, MP-365 does not certify systems or promise compliance with any federal or
 Q: Can MP-365 review who has access to our CRM?
 A: Yes, MP-365 audits Dynamics 365 security roles and finds users with more access than they need, such as unnecessary Admin rights. The review documents access levels and recommends changes. It covers CRM roles, not security operations or monitoring.
 Q: Has MP-365 worked with government agencies?
-A: Yes, MP-365 manages and supports Dynamics 365 CRM for the US Department of Transportation and works with the Connecticut Department of Public Health. These are the only government results MP-365 names. Other details of those engagements are not published here.
+A: Yes, MP-365 manages and supports Dynamics 365 CRM for a federal agency and works with a state public health agency. Other details of those engagements are not published here. Ask on a discovery call, and MP-365 will explain what it can share.
 Q: How do we start with MP-365 on a government CRM?
 A: Start with a discovery call about your cases, roles and current system. MP-365 then proposes a small first piece of work, such as an access review or a case-tracking pilot, before any wider change. Use the contact page to set up the call.
 
@@ -5044,7 +5044,7 @@ Reports built by hand | Builds live dashboards over CRM data so leaders open one
 
 ### Proof: contract tracking and CRM support from similar projects
 MP-365 has built contract management with defined stages, owners, reminders and dashboards for legal and finance teams. The client and industry are withheld, and the same pattern applies to hospital and distributor agreements.
-MP-365 also supports Hunter Panels, a manufacturing client, where Dynamics CRM support aligned the platform with the business and cut manual work. That result comes from manufacturing, not from a medical device company. More summaries are on the clients page.
+MP-365 also supports a manufacturing client, where Dynamics CRM support aligned the platform with the business and cut manual work. That result comes from manufacturing, not from a medical device company. More summaries are on the clients page.
 
 ### Microsoft tools used for medical device teams
 Product | Role for a device company
@@ -5195,7 +5195,7 @@ SharePoint for healthcare gives teams a controlled home for policies, procedures
 Microsoft 365 for healthcare organizations also includes Teams for communication and Power Automate for routing approvals. MP-365 designs the structure and permissions. Your compliance staff decide whether the result meets your own rules.
 
 ### Proof: public health agency and case tracking experience
-MP-365 has worked with the Connecticut Department of Public Health, a state government client. This page does not claim a specific result for that engagement.
+MP-365 has worked with a state public health agency. This page does not claim a specific result for that engagement.
 MP-365 has also replaced email-based support with one case system showing owner, status and urgency. That client and industry are withheld, and the result is not a healthcare result. See the clients page for more.
 
 ### Microsoft tools used in healthcare administration
@@ -5227,7 +5227,7 @@ A: No. Dynamics 365 is not an electronic health record, and MP-365 does not do c
 Q: How can SharePoint help with document control in healthcare?
 A: SharePoint libraries keep policies, procedures and forms in one place with version history, metadata and approval workflows. Owners control who may edit and who may read. MP-365 designs the library structure through its information architecture work so staff find the current version.
 Q: Has MP-365 worked with public health agencies?
-A: Yes. MP-365 has worked with the Connecticut Department of Public Health, a state government client. This page does not publish results from that engagement. You can ask about relevant experience on a discovery call, and MP-365 will explain what it can share.
+A: Yes. MP-365 has worked with a state public health agency. This page does not publish results from that engagement. You can ask about relevant experience on a discovery call, and MP-365 will explain what it can share.
 Q: How do you track service requests in a healthcare organization?
 A: Log each request as a case with a requester, owner, category, status and urgency. Queues route requests to the right team, and dashboards show what is overdue. Dynamics 365 Customer Service supports this, and MP-365 configures categories and routing to match how your departments work.
 

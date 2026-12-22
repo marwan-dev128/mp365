@@ -29,7 +29,7 @@ const PILLAR_IMAGES = [
     linkText: "See how pricing works",
   },
   {
-    image: "/images/mp365/case-studies/carlisle-construction-microsoft-365.webp",
+    image: "/images/mp365/case-studies/construction-materials-plant.webp",
     href: "/clients/",
     linkText: "See client results",
   },

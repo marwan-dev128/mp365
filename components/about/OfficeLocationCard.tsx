@@ -5,7 +5,7 @@ export interface OfficeLocationCardProps {
   eyebrow?: string;
   title?: string;
   description?: string;
-  address?: string;
+  serviceArea?: string;
   phone?: string;
   phoneHref?: string;
   email?: string;
@@ -16,7 +16,7 @@ export function OfficeLocationCard({
   eyebrow = defaultData.locationCard.eyebrow,
   title = defaultData.locationCard.title,
   description = defaultData.locationCard.description,
-  address = defaultData.locationCard.address,
+  serviceArea = defaultData.locationCard.serviceArea,
   phone = defaultData.locationCard.phone,
   phoneHref = defaultData.locationCard.phoneHref,
   email = defaultData.locationCard.email,
@@ -50,10 +50,7 @@ export function OfficeLocationCard({
               {/* Regional Coverage Pills & SLA */}
               <div className="mt-7 flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-mp-petrol border border-mp-border shadow-2xs">
-                  Vernon, CT Headquarters
-                </span>
-                <span className="inline-flex items-center rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-mp-petrol border border-mp-border shadow-2xs">
-                  New England &amp; Tri-State
+                  Remote delivery
                 </span>
                 <span className="inline-flex items-center rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-mp-petrol border border-mp-border shadow-2xs">
                   North America Nationwide
@@ -68,17 +65,17 @@ export function OfficeLocationCard({
             <div className="lg:col-span-5">
               <div className="rounded-[24px] sm:rounded-[28px] bg-white border border-mp-border p-6 sm:p-8 shadow-xs hover:border-mp-petrol/30 transition-all">
                 <h3 className="text-xs font-bold uppercase tracking-wider text-mp-muted mb-5 flex items-center justify-between">
-                  <span>Direct Office Information</span>
+                  <span>Direct Contact Information</span>
                   <span className="text-[10px] bg-mp-parchment text-mp-petrol px-2 py-0.5 rounded-md font-bold">EST / UTC-5</span>
                 </h3>
 
                 <dl className="space-y-4 text-sm">
                   <div>
                     <dt className="text-[11px] font-bold uppercase tracking-wider text-mp-muted">
-                      Headquarters
+                      Service Area
                     </dt>
                     <dd className="mt-1 font-semibold text-mp-ink leading-relaxed">
-                      {address}
+                      {serviceArea}
                     </dd>
                   </div>
 

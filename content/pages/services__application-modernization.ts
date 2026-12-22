@@ -128,9 +128,9 @@ export const page: PageContent = {
     },
     {
       type: "prose",
-      heading: "Proof from release automation at OTIS Elevator",
+      heading: "Proof: release automation at an elevator company",
       paragraphs: [
-        "At OTIS Elevator, MP-365 provided platform and operations leadership for Dynamics, which made deployments faster and smoother. A deployment that took 13 hours now takes 4, and manual errors fell to near zero. The [DevOps & Release Automation](/services/application-modernization/devops-release-automation/) page explains the approach. More results are on the [Clients](/clients/) page.",
+        "At an elevator company, MP-365 provided platform and operations leadership for Dynamics, which made deployments faster and smoother. A deployment that took 13 hours now takes 4, and manual errors fell to near zero. The [DevOps & Release Automation](/services/application-modernization/devops-release-automation/) page explains the approach. More results are on the [Clients](/clients/) page.",
       ],
     },
     {
