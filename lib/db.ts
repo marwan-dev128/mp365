@@ -7,6 +7,13 @@ import { PrismaPg } from "@prisma/adapter-pg";
 // from hot-reload creating a new PrismaClient on every edit.
 const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
 
+/** False when DATABASE_URL is missing, a placeholder, or a local URL on Vercel. */
+export function hasDatabase(): boolean {
+  const url = process.env.DATABASE_URL;
+  if (!url || url.includes("placeholder")) return false;
+  return !(process.env.VERCEL && (url.includes("localhost") || url.includes("127.0.0.1")));
+}
+
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 
 export const prisma =

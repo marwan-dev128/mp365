@@ -1,6 +1,7 @@
 "use server";
 
-import { prisma } from "@/lib/db";
+import { hasDatabase, prisma } from "@/lib/db";
+import { deliverLead, type LeadStore } from "@/lib/lead-delivery";
 
 export type ContactState =
   | { status: "idle" }
@@ -26,6 +27,16 @@ const LIMITS = {
 // rather than trusted, since these arrive from hidden inputs the client controls.
 const SITE_PATH = /^\/[a-z0-9\-/]*\/$/;
 const SLUG = /^[a-z0-9-]+$/;
+
+const submissionStore: LeadStore = {
+  save: async (lead) => {
+    const saved = await prisma.contactSubmission.create({ data: lead, select: { id: true } });
+    return saved.id;
+  },
+  markForwarded: async (id) => {
+    await prisma.contactSubmission.update({ where: { id }, data: { forwardedAt: new Date() } });
+  },
+};
 
 function clean(value: FormDataEntryValue | null, max: number): string {
   return typeof value === "string" ? value.trim().slice(0, max) : "";
@@ -65,66 +76,27 @@ export async function submitContact(
     return { status: "error", message: "Please check the highlighted fields.", fieldErrors };
   }
 
-  let submissionId: string;
-  try {
-    const saved = await prisma.contactSubmission.create({
-      data: {
-        name,
-        email,
-        company: company || null,
-        message,
-        industry: industry || null,
-        topic: topic || null,
-        sourcePath: sourcePath || null,
-      },
-      select: { id: true },
-    });
-    submissionId = saved.id;
-  } catch (error) {
-    console.error("[contact] failed to persist submission", error);
+  const delivered = await deliverLead(
+    {
+      name,
+      email,
+      company: company || null,
+      message,
+      industry: industry || null,
+      topic: topic || null,
+      sourcePath: sourcePath || null,
+    },
+    {
+      store: hasDatabase() ? submissionStore : null,
+      webhookUrl: process.env.CONTACT_WEBHOOK_URL,
+    },
+  );
+  if (!delivered) {
     return {
       status: "error",
       message:
-        "Something went wrong on our end and your message wasn't saved. Please email info@mp-365.com directly.",
+        "Something went wrong on our end and your message wasn't sent. Please email info@mp-365.com directly.",
     };
-  }
-
-  // Store-then-forward: the enquiry is already durable, so a webhook failure
-  // degrades to "not yet forwarded" rather than a lost lead. Configure
-  // CONTACT_WEBHOOK_URL (Teams/Slack/CRM) to enable notifications.
-  const webhook = process.env.CONTACT_WEBHOOK_URL;
-  if (webhook) {
-    try {
-      const res = await fetch(webhook, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          text: [
-            `New MP-365 enquiry from ${name}${company ? ` (${company})` : ""} <${email}>`,
-            ...(industry ? [`Industry: ${industry}`] : []),
-            ...(topic ? [`Topic: ${topic}`] : []),
-            ...(sourcePath ? [`Page: ${sourcePath}`] : []),
-            "",
-            message,
-          ].join("\n"),
-          industry: industry || null,
-          topic: topic || null,
-          sourcePath: sourcePath || null,
-          submissionId,
-        }),
-        signal: AbortSignal.timeout(8000),
-      });
-      if (res.ok) {
-        await prisma.contactSubmission.update({
-          where: { id: submissionId },
-          data: { forwardedAt: new Date() },
-        });
-      } else {
-        console.error(`[contact] webhook returned ${res.status} for ${submissionId}`);
-      }
-    } catch (error) {
-      console.error(`[contact] webhook failed for ${submissionId}`, error);
-    }
   }
 
   return { status: "success" };

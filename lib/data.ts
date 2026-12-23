@@ -1,5 +1,5 @@
 import { cache } from "react";
-import { prisma } from "./db";
+import { hasDatabase, prisma } from "./db";
 import type { BlogCluster as PrismaBlogCluster } from "@prisma/client";
 import {
   getBlogClusterCtaFallback,
@@ -50,14 +50,7 @@ function mapFaqs(faqs: { question: string; answer: string }[]): Faq[] {
  * falls back to the static content seed so builds and pages never crash.
  */
 async function withFallback<T>(queryFn: () => Promise<T>, fallbackFn: () => T | Promise<T>): Promise<T> {
-  const dbUrl = process.env.DATABASE_URL;
-  if (
-    !dbUrl ||
-    dbUrl.includes("placeholder") ||
-    (process.env.VERCEL && (dbUrl.includes("localhost") || dbUrl.includes("127.0.0.1")))
-  ) {
-    return fallbackFn();
-  }
+  if (!hasDatabase()) return fallbackFn();
   try {
     return await queryFn();
   } catch {

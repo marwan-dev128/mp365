@@ -59,7 +59,7 @@ Tokens and primitives are in `app/globals.css`. Base element styles stay inside 
 
 ## Before launch
 
-- Set the env vars in `.env.example`: analytics IDs, search console verification, booking URL and `CONTACT_WEBHOOK_URL`. Without the webhook, enquiries only sit in the `ContactSubmission` table.
+- Set the env vars in `.env.example`: analytics IDs, search console verification, booking URL and `CONTACT_WEBHOOK_URL`. The contact form needs the webhook or a database: with neither, visitors see an error. With a database only, enquiries just sit in the `ContactSubmission` table.
 - Point `DATABASE_URL` at production Postgres, then run `npm run db:deploy` and `npm run db:seed`.
 - Import the blog posts. Their URLs do not change, so each returns 404 until it is imported.
 - Work through `content/TODO.md`.
